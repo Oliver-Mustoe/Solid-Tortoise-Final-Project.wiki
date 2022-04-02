@@ -9,7 +9,7 @@ PICTURE
 PICTURE  
 ## Join all Windows systems to the domain and at least one of your Linux systems. (WIP)
 * Any machine should be able to log into the domain  
-PICTURE  
+![image](https://user-images.githubusercontent.com/71083461/161404199-759d3348-fb61-4686-b2d9-840433b83626.png)  
 
 * Any machine should be to ping machines in the network
-PICTURE  
+![image](https://user-images.githubusercontent.com/71083461/161404213-e29079f2-2193-4ae4-8cf6-8b55baacea63.png)  
