@@ -17,7 +17,7 @@ Restart
 * Encrypt the folder with the command `ansible-vault encrypt Solid-Tortoise/ANSIBLE_WITH_PREP/ANSIBLE/group_vars/all.yml`
 ### Setup Keys: Windows
 (**NOTE:** xxx = server last octet, yyy = machine hostname)
-* Once the computer has ssh capabilities, run `scp id_rsa.pub administrator@172.16.1.xx: /C:/ProgramData/ssh/administrators_authorized_keys` to give it the keys it needs for "Authorized_keys"
+* Once the computer has ssh capabilities, run `scp id_rsa.pub administrator@172.16.1.xxx: /C:/ProgramData/ssh/administrators_authorized_keys` to give it the keys it needs for "Authorized_keys"
 * Once the computer has given it's keys to the machine, run `cat yyy_key.pub >> ~/.ssh/authorized_keys`
 * You should now be able to ssh into each of the machines without a password
 ## Completing Milestones
