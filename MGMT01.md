@@ -16,6 +16,6 @@
 
 ## Add Features, Tools & Add Servers
 
-* Add `DNS Server Tools`
+* Add `DNS Server Tools` & `AD DS and AD LDS Tools`
 * Then go to the all server tab
     * Just click `find now` and add DC01 & DC02 to the server list
