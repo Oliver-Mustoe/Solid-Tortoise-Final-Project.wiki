@@ -4,4 +4,13 @@
 * Use 172.16.1.2 for the default gateway and as a temporary DNS
 * Go to the PC properties and change the computer name to WKS02
 ## Setup for Ansible playbooks
-*
+## Setup for Ansible playbooks
+### Either
+* Download the repository as a .zip
+### Or
+* Run the following command to install ssh capabilities `Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0`
+* Have a workstation ssh over the needed files with the command `scp $PATH\PS_PREP\* administrator@172.16.1.101:`
+### Then
+* Setup ssh and create keys with the command `.\OpenSSH_Configer.ps1`
+* Then ssh you key file over to mgmt02 with the command `scp ~/.ssh/id_rsa.pub deployer@172.16.1.16:dc01_key.pub`
+* After mgmt02 has added it's key to your server, run `.\Authorized_keys.ps1`
