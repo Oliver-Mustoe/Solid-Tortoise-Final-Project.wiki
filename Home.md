@@ -1,13 +1,13 @@
 ## Build Documentation
 | System | LAN IP              | Description                     |
 |--------|---------------------|---------------------------------|
-| [FW01]   | 172.16.1.2          | Pfsense Firewall                |
-| [DC01]   | 172.16.1.20         | Windows Server 2019 Server Core |
-| [DC02]   | 172.16.1.13         | Windows Server 2019 Server Core |
-| [MGMT01] | 172.16.1.14         | Windows Server 2019             |
-| [MGMT02] | 172.16.1.16         | Ubuntu 20.04 Cloud Server       |
-| [WKS01]  | 172.16.1.100 - TEMP | Windows 10                      |
-| [WKS02]  | 172.16.1.101 - TEMP | Windows 10                      |
+| [[FW01]]   | 172.16.1.2          | Pfsense Firewall                |
+| [[DC01]]   | 172.16.1.20         | Windows Server 2019 Server Core |
+| [[DC02]]   | 172.16.1.13         | Windows Server 2019 Server Core |
+| [[MGMT01]] | 172.16.1.14         | Windows Server 2019             |
+| [[MGMT02]] | 172.16.1.16         | Ubuntu 20.04 Cloud Server       |
+| [[WKS01]]  | 172.16.1.100 - TEMP | Windows 10                      |
+| [[WKS02]]  | 172.16.1.101 - TEMP | Windows 10                      |
 | DFS01  | WIP                 |                                 |
 | DFS02  | WIP                 |                                 |
 | DHCP01 | WIP                 |                                 |
