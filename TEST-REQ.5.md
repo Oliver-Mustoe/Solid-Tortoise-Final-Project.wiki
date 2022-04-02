@@ -1,8 +1,10 @@
 ## MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure. (WIP)
-* mgmt01 should have the capabilities of a regular workstation (see below), and should have access to server manager
-PICTURE  
-* Inside Active Directory Module, you should be able to that dc01 and dc02 are enabled and running
-PICTURE  
+* mgmt01 should have the capabilities of a regular workstation (see below), and should have access to server manager  
+![image](https://user-images.githubusercontent.com/71083461/161404368-c60e1c51-7373-43c5-baeb-3d2e5267969e.png)
+
+* Inside Active Directory Module, you should be able to that dc01 and dc02 are enabled and running the desired modules
+![image](https://user-images.githubusercontent.com/71083461/161404457-f8f15f2f-8840-48f6-b3f3-7ff199c0179f.png)  
+![image](https://user-images.githubusercontent.com/71083461/161404463-55c772f1-339e-42fb-8316-54d80c505667.png)
 
 ## Your domain should be your groupname.local. 
 * When, on any workstation, you run ipconfig you should see that you domain is set to "tortoise.local"  
