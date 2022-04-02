@@ -14,7 +14,7 @@
 * Then ssh you key file over to mgmt02 with the command `scp ~/.ssh/id_rsa.pub deployer@172.16.1.16:dc01_key.pub`
 * After mgmt02 has added it's key to your server, run `.\Authorized_keys.ps1`
 
-## Add Features & Tools & Add Servers
+## Add Features, Tools & Add Servers
 
 * Add `DNS Server Tools`
 * Then go to the all server tab
