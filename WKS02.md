@@ -1,9 +1,8 @@
 ## Setup for routing
 * Search for the network and sharing center and enter its IPv4 settings
-* For WKS01 use 172.16.1.100/24 for its temporary IP
+* For WKS02 use 172.16.1.101/24 for its temporary IP
 * Use 172.16.1.2 for the default gateway and as a temporary DNS
 * Go to the PC properties and change the computer name to WKS02
-## Setup for Ansible playbooks
 ## Setup for Ansible playbooks
 ### Either
 * Download the repository as a .zip
