@@ -1,5 +1,24 @@
 ## Setup for routing
+* Edit the network plan `sudo vi /etc/netplan/00-installer-config.yaml`  
+* Fill it in with the following:  
+![image](https://user-images.githubusercontent.com/71083461/161400225-fa72bfb8-7a56-4dde-8260-acfc17abfc0c.png)  
+* Set the hostname with `sudo hostnamectl set-hostname mgmt02`  
 
-*
+Restart
 ## Setup for Ansible playbooks
-*
+### Pre-flight
+* First git the repository `git clone https://github.com/Oliver-Mustoe/Solid-Tortoise.`
+* Get the needed user and setup future sudoers `bash Solid-Tortoise/ANSIBLE_WITH_PREP/BASH_PREP/deployer_ansible_admin.bash`, 
+* git the repository again as the user `git clone https://github.com/Oliver-Mustoe/Solid-Tortoise.`
+* Then run `bash Solid-Tortoise/ANSIBLE_WITH_PREP/BASH_PREP/deployer_ansible_admin.bash`
+* Restart the system
+* Log in as the deployer user
+* Edit Solid-Tortoise/ANSIBLE_WITH_PREP/ANSIBLE/group_vars/all.yml and populate it with the needed local usernames and passwords
+* Encrypt the folder with the command `ansible-vault encrypt Solid-Tortoise/ANSIBLE_WITH_PREP/ANSIBLE/group_vars/all.yml`
+### Setup Keys: Windows
+(**NOTE:** xxx = server last octet, yyy = machine hostname)
+* Once the computer has ssh capabilities, run `scp id_rsa.pub administrator@172.16.1.xx: /C:/ProgramData/ssh/administrators_authorized_keys` to give it the keys it needs for "Authorized_keys"
+* Once the computer has given it's keys to the machine, run `cat yyy_key.pub >> ~/.ssh/authorized_keys`
+* You should now be able to ssh into each of the machines without a password
+## Completing Milestones
+To complete Milestone 1 enter `ansible-playbook -i inventory Milestone1.yaml`
