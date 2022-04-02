@@ -35,5 +35,6 @@
 
 ## Network diagrams
 ### Milestone 1
-![unknown](https://user-images.githubusercontent.com/71083461/161403274-5b63a597-cdba-4109-b510-47f0760e993a.png)
+![ASa](https://user-images.githubusercontent.com/71083461/161404704-c1928bac-8003-4802-b8c2-b446e6d64f54.png)
+
 
