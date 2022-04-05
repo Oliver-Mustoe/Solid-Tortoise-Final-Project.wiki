@@ -9,6 +9,7 @@
 ### Or
 * Run the following command to install ssh capabilities `Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0`
 * Then enable and set the startup type of the `sshd service with the commands Start-Service` & `sshd Set-Service -Name sshd -StartupType Automatic`
+* Then enable and set the startup type of the `sshd service with the commands Start-Service` & `sshd Set-Service -Name sshd -StartupType Automatic`
 * Have a workstation ssh over the needed files with the command `scp $PATH\PS_PREP\* administrator@172.16.1.100:`
 ### Then
 * Setup ssh and create keys with the command `.\OpenSSH_Configer.ps1`
