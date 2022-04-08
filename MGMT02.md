@@ -21,4 +21,4 @@ Restart
 * Once the computer has given it's keys to the machine, run `cat yyy_key.pub >> ~/.ssh/authorized_keys`
 * You should now be able to ssh into each of the machines without a password
 ## Completing Milestones
-To complete Milestone 1 enter `ansible-playbook -i inventory Milestone1.yaml`
+To complete Milestone 1 enter `ansible-playbook -i inventory Milestone1.yaml` from inside '~/Solid-Tortoise-Final-Project/ANSIBLE_AND_PREP/ANSIBLE/'
