@@ -2,7 +2,7 @@
 * mgmt01 should have the capabilities of a regular workstation (see below), and should have access to server manager  
 ![image](https://user-images.githubusercontent.com/71083461/161404368-c60e1c51-7373-43c5-baeb-3d2e5267969e.png)
 
-* Inside Active Directory Module, you should be able to that dc01 and dc02 are enabled and running the desired modules (after they have been added)
+* Inside Active Directory Module, you should be able to see that dc01 and dc02 are enabled and running the desired modules (after they have been added)
 ![image](https://user-images.githubusercontent.com/71083461/161404457-f8f15f2f-8840-48f6-b3f3-7ff199c0179f.png)  
 ![image](https://user-images.githubusercontent.com/71083461/161404463-55c772f1-339e-42fb-8316-54d80c505667.png)
 
