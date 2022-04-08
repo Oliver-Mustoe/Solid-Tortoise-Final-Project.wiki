@@ -1,4 +1,4 @@
-# Redundant AD infrastructure using DC1 + DC2
+# 1: Redundant AD infrastructure using DC1 + DC2
 
 ## DC2 test
 * Turning off DC1 altogether will allow for DC2 to kick in and for the AD to still be accessible by the workstations and management.
