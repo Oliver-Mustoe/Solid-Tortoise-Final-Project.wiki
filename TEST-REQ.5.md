@@ -2,12 +2,12 @@
 * mgmt01 should have the capabilities of a regular workstation (see below), and should have access to server manager  
 ![image](https://user-images.githubusercontent.com/71083461/161404368-c60e1c51-7373-43c5-baeb-3d2e5267969e.png)
 
-* Inside Active Directory Module, you should be able to see that dc01 and dc02 are enabled and running the desired modules (after they have been added)
+* Inside Server Manager, you should be able to see that dc01 and dc02 are enabled and running the desired modules (after they have been added)
 ![image](https://user-images.githubusercontent.com/71083461/161404457-f8f15f2f-8840-48f6-b3f3-7ff199c0179f.png)  
 ![image](https://user-images.githubusercontent.com/71083461/161404463-55c772f1-339e-42fb-8316-54d80c505667.png)
 
 ## Your domain should be your groupname.local. 
-* When, on any workstation, you run ipconfig you should see that you domain is set to "tortoise.local"  
+* When, on any workstation, you can run ipconfig you should see that you domain is set to "tortoise.local"  
 ![image](https://user-images.githubusercontent.com/71083461/161404199-759d3348-fb61-4686-b2d9-840433b83626.png)   
 ## Join all Windows systems to the domain and at least one of your Linux systems. (WIP)
 * Any machine should be able to run whoami, and see the that you are in the domain with a domain account  
