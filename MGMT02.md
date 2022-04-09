@@ -14,6 +14,7 @@ Restart
 * Log in as the deployer user
 * Edit Solid-Tortoise/ANSIBLE_WITH_PREP/ANSIBLE/group_vars/all.yml and populate it with the needed usernames and passwords
 * Encrypt the folder with the command `ansible-vault encrypt Solid-Tortoise/ANSIBLE_WITH_PREP/ANSIBLE/group_vars/all.yml`
+* Run the following two commands for passwordless ssh for ~6hrs `eval $(ssh-agent)` and `ssh-add -t 20000`
 ### Setup Keys: Windows
 (**NOTE:** xxx = server last octet, yyy = machine hostname)
 * Once the computer has ssh capabilities, run `scp ~/.ssh/id_rsa.pub administrator@172.16.1.xxx: /C:/ProgramData/ssh/administrators_authorized_keys` to give it the keys it needs for "Authorized_keys"
