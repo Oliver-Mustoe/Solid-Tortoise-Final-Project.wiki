@@ -12,7 +12,7 @@
 * Have a workstation ssh over the needed files with the command `scp $PATH\PS_PREP\* champuser@172.16.1.14:`
 ### Then
 * Setup ssh and create keys with the command `.\OpenSSH_Configer.ps1`
-* Then ssh you key file over to mgmt02 with the command `scp ~/.ssh/id_rsa.pub deployer@172.16.1.16:dc01_key.pub`
+* Then ssh you key file over to mgmt02 with the command `scp ~/.ssh/id_rsa.pub deployer@172.16.1.16:mgmt01_key.pub` (press tab after "id_rsa.pub")
 * After mgmt02 has added it's key to your server, run `.\Authorized_keys.ps1`
 
 ## Add Features, Tools & Add Servers
