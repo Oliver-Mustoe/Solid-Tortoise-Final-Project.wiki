@@ -13,5 +13,5 @@
 ### Then
 From a administrative powershell session:
 * Setup ssh and create keys with the command `.\OpenSSH_Configer.ps1`
-* Then ssh you key file over to mgmt02 with the command `scp ~/.ssh/id_rsa.pub deployer@172.16.1.16:wks02_key.pub`
+* Then ssh you key file over to mgmt02 with the command `scp ~/.ssh/id_rsa.pub deployer@172.16.1.16:wks02_key.pub` (press tab after "id_rsa.pub")
 * After mgmt02 has added it's key to your server, run `.\Authorized_keys.ps1`
