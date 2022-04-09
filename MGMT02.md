@@ -12,7 +12,7 @@ Restart
 * git the repository again as the user `git clone https://github.com/Oliver-Mustoe/Solid-Tortoise.`
 * Restart the system
 * Log in as the deployer user
-* Edit Solid-Tortoise/ANSIBLE_WITH_PREP/ANSIBLE/group_vars/all.yml and populate it with the needed usernames and passwords for the systems listed
+* Edit Solid-Tortoise/ANSIBLE_WITH_PREP/ANSIBLE/group_vars/all.yml and populate it with the needed usernames and passwords
 * Encrypt the folder with the command `ansible-vault encrypt Solid-Tortoise/ANSIBLE_WITH_PREP/ANSIBLE/group_vars/all.yml`
 ### Setup Keys: Windows
 (**NOTE:** xxx = server last octet, yyy = machine hostname)
