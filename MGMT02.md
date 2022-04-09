@@ -1,6 +1,6 @@
 ## Setup for routing
 * Edit the network plan `sudo vi /etc/netplan/00-installer-config.yaml`  
-* Fill it in with the following:  
+ Fill it in with the following:  
 ![image](https://user-images.githubusercontent.com/71083461/161400225-fa72bfb8-7a56-4dde-8260-acfc17abfc0c.png)  
 * Set the hostname with `sudo hostnamectl set-hostname mgmt02`  
 
