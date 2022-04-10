@@ -1,0 +1,28 @@
+# 1: Redundant AD infrastructure using DC1 + DC2
+
+## DC2 test
+* Turning off DC1 altogether will allow for DC2 to kick in and for the AD to still be accessible by the workstations and management.
+
+## While DC1 is off...
+* Log back into a workstation using the AD accounts created to test this while DC1 is temporarily shut off.  
+* Run the following commands to test functionality   
+![image](https://user-images.githubusercontent.com/71083461/162553677-17836966-bbc8-42c1-be90-182f65b5a69f.png)
+
+# 2: MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure. (WIP)
+* mgmt01 should have the capabilities of a regular workstation (see below), and should have access to server manager  
+![image](https://user-images.githubusercontent.com/71083461/162553778-8f9b04d9-a91e-4484-b6ba-c260d5bf42a0.png)
+
+* Inside Server Manager, you should be able to see that dc01 and dc02 are enabled and running the desired modules (after they have been added)
+![image](https://user-images.githubusercontent.com/71083461/162553798-bbf73eac-6912-4f69-ad3d-66c1247c72da.png) 
+![image](https://user-images.githubusercontent.com/71083461/162553806-924ee0f2-f9e1-40a6-86b0-fde4f6cf5d82.png)
+
+# 3: Your domain should be your groupname.local. 
+* When, on any workstation, you can run ipconfig you should see that you domain is set to "tortoise.local"  
+![image](https://user-images.githubusercontent.com/71083461/162553732-5dac7e6e-9f57-47bb-aff1-5ea579b21241.png)  
+
+# 4: Join all Windows systems to the domain and at least one of your Linux systems. (WIP)
+* Any machine should be able to run whoami, and see the that you are in the domain with a domain account  
+![image](https://user-images.githubusercontent.com/71083461/162553744-7392cfda-8b5b-496b-a216-904232beb621.png)  
+
+* Any machine should be to ping machines in the network  
+![image](https://user-images.githubusercontent.com/71083461/162553841-a54257d2-68d7-4539-b7c4-6cdfa11d15f2.png)
