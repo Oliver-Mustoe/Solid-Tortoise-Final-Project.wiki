@@ -9,7 +9,7 @@
 ![image](https://user-images.githubusercontent.com/71083461/162553677-17836966-bbc8-42c1-be90-182f65b5a69f.png)
 
 # 2: MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure. (WIP)
-* mgmt01 should have the capabilities of a regular workstation (see below), and should have access to server manager  
+* mgmt01 should have the capabilities of a regular workstation, and should have access to server manager  
 ![image](https://user-images.githubusercontent.com/71083461/162553778-8f9b04d9-a91e-4484-b6ba-c260d5bf42a0.png)
 
 * Inside Server Manager, you should be able to see that dc01 and dc02 are enabled and running the desired modules (after they have been added)
