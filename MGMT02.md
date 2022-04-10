@@ -7,11 +7,11 @@
 Restart
 ## Setup for Ansible playbooks
 ### Pre-flight
-* First git the repository `git clone https://github.com/Oliver-Mustoe/Solid-Tortoise.`
+* First git the repository `git clone https://github.com/Oliver-Mustoe/Solid-Tortoise.git`
 * Get the needed user and setup future sudoers `bash Solid-Tortoise/ANSIBLE_WITH_PREP/BASH_PREP/deployer_ansible_admin.bash`, 
-* git the repository again as the user `git clone https://github.com/Oliver-Mustoe/Solid-Tortoise.`
 * Restart the system
 * Log in as the deployer user
+* git the repository again as the user `git clone https://github.com/Oliver-Mustoe/Solid-Tortoise.git`
 * Edit Solid-Tortoise/ANSIBLE_WITH_PREP/ANSIBLE/group_vars/all.yml and populate it with the needed usernames and passwords
 * Encrypt the folder with the command `ansible-vault encrypt Solid-Tortoise/ANSIBLE_WITH_PREP/ANSIBLE/group_vars/all.yml`
 * Run the following two commands for passwordless ssh for ~6hrs `eval $(ssh-agent)` and `ssh-add -t 20000`
@@ -21,4 +21,4 @@ Restart
 * Once the workstation has given it's keys to mgmt02, run `cat yyy_key.pub >> ~/.ssh/authorized_keys`
 * You should now be able to ssh into each of the machines without a password
 ## Completing Milestones
-To complete Milestone 1 enter `ansible-playbook -i inventory Milestone1.yaml` (may need to add "--ask-vault-pass" if you decide to vault, instructions in the all.yml file) from inside `~/Solid-Tortoise-Final-Project/ANSIBLE_AND_PREP/ANSIBLE/`
+To complete Milestone 1 enter `ansible-playbook -i inventory Milestone01.yaml` (may need to add "--ask-vault-pass" if you decide to vault, instructions in the all.yml file) from inside `~/Solid-Tortoise-Final-Project/ANSIBLE_AND_PREP/ANSIBLE/`
