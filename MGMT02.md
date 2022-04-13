@@ -10,7 +10,7 @@ Restart
 * First git the repository `git clone https://github.com/Oliver-Mustoe/Solid-Tortoise.git`
 * Get the needed user and setup future sudoers `bash Solid-Tortoise/ANSIBLE_WITH_PREP/BASH_PREP/`[deployer_ansible_admin.bash](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/BASH_PREP/deployer_ansible_admin.bash), 
 * Restart the system
-* Log in as the deployer user
+* Log in as the hatchling user
 * git the repository again as the user `git clone https://github.com/Oliver-Mustoe/Solid-Tortoise.git`
 * Edit Solid-Tortoise/ANSIBLE_WITH_PREP/ANSIBLE/group_vars/all.yml and populate it with the needed usernames and passwords
 * Encrypt the folder with the command `ansible-vault encrypt Solid-Tortoise/ANSIBLE_WITH_PREP/ANSIBLE/group_vars/`[all.yml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/group_vars/all.yml)
@@ -23,7 +23,7 @@ Restart
 ### Setup Keys: Linux
 (**NOTE:** xxx = server last octet, yyy = machine hostname, zzz = host username)
 * Once the computer is set, run `scp Solid-Tortoise/ANSIBLE_WITH_PREP/BASH_PREP/deployer_ansible_receive.bash zzz@172.16.1.xxx:` to copy the needed files to the host
-* Then, once they have ran the command, then send over the ssh key with `ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@172.16.1.xxx`
+* Then, once they have ran the command, then send over the ssh key with `ssh-copy-id -i ~/.ssh/id_rsa.pub hatchling@172.16.1.xxx`
 * Should now be able to ssh into the linux machine
 
 
