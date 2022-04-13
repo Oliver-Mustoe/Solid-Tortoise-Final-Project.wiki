@@ -13,7 +13,7 @@ Restart
 * Log in as the deployer user
 * git the repository again as the user `git clone https://github.com/Oliver-Mustoe/Solid-Tortoise.git`
 * Edit Solid-Tortoise/ANSIBLE_WITH_PREP/ANSIBLE/group_vars/all.yml and populate it with the needed usernames and passwords
-* Encrypt the folder with the command `ansible-vault encrypt Solid-Tortoise/ANSIBLE_WITH_PREP/ANSIBLE/group_vars/all.yml`
+* Encrypt the folder with the command `ansible-vault encrypt Solid-Tortoise/ANSIBLE_WITH_PREP/ANSIBLE/group_vars/`[all.yml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/group_vars/all.yml)
 * Run the following two commands for passwordless ssh for ~6hrs `eval $(ssh-agent)` and `ssh-add -t 20000`
 ### Setup Keys: Windows
 (**NOTE:** xxx = server last octet, yyy = machine hostname)
