@@ -18,5 +18,5 @@ From an administrative powershell session:
 * After mgmt02 has added it's key to your server, run [~\Authorized_keys.ps1](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/PS_PREP/Authorized_keys.ps1) (press tab after typing)
 
 ## DHCP Setup
-From an administrative powershell session:
+From an administrative powershell session:  
 Run the following command to activate DHCP on the computer: `netsh interface ip set address "Ethernet0" dhcp`
