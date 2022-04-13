@@ -13,7 +13,7 @@
 ### Then
 From a administrative powershell session:
 * First set your execution policy to unrestricted `set-executionpolicy unrestricted`
-* Setup ssh and create keys with the command `~\OpenSSH_Configer.ps1` (press tab after typing)
+* Setup ssh and create keys with the command [~\Authorized_keys.ps1](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/PS_PREP/Authorized_keys.ps1) (press tab after typing)
 * Then ssh your key file over to mgmt02 with the command `scp ~/.ssh/id_rsa.pub deployer@172.16.1.16:mgmt01_key.pub` (press tab after "id_rsa.pub")
 * After mgmt02 has added it's key to your server, run `~\Authorized_keys.ps1` (press tab after typing)
 
