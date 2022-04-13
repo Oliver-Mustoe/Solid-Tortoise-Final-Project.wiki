@@ -6,3 +6,7 @@
 * Search Domain `tortoise.local`
 
 ## Setup for Ansible playbooks
+* Set root password
+* From mgmt02 send over deployer_ansible_receive.bash
+* Ran on localhost system
+* Copy public ssh key from mgmt02
