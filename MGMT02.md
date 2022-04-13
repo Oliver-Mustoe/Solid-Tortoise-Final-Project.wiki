@@ -16,14 +16,14 @@ Restart
 * Encrypt the folder with the command `ansible-vault encrypt Solid-Tortoise/ANSIBLE_WITH_PREP/ANSIBLE/group_vars/`[all.yml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/group_vars/all.yml)
 * Run the following two commands for passwordless ssh for ~6hrs `eval $(ssh-agent)` and `ssh-add -t 20000`
 ### Setup Keys: Windows
-(**NOTE:** xxx = server last octet, yyy = machine hostname/ip, zzz = host username)
+(**NOTE:** xxx = server last octet, yyy = machine hostname, zzz = host username)
 * Once the computer has ssh capabilities, run `scp ~/.ssh/id_rsa.pub zzz@172.16.1.xxx: /C:/ProgramData/ssh/administrators_authorized_keys` to give it the keys it needs for "Authorized_keys"
 * Once the workstation has given it's keys to mgmt02, run `cat yyy_key.pub >> ~/.ssh/authorized_keys`
 * You should now be able to ssh into each of the machines without a password
 ### Setup Keys: Linux
-(**NOTE:** xxx = server last octet, yyy = machine hostname/ip, zzz = host username)
-* Once the computer is set, run `scp Solid-Tortoise/ANSIBLE_WITH_PREP/BASH_PREP/deployer_ansible_receive.bash zzz@yyy:` to copy the needed files to the host
-* Then, once they have ran the command, then send over the ssh key with `ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@yyy`
+(**NOTE:** xxx = server last octet, yyy = machine hostname, zzz = host username)
+* Once the computer is set, run `scp Solid-Tortoise/ANSIBLE_WITH_PREP/BASH_PREP/deployer_ansible_receive.bash zzz@172.16.1.xxx:` to copy the needed files to the host
+* Then, once they have ran the command, then send over the ssh key with `ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@172.16.1.xxx`
 * Should now be able to ssh into the linux machine
 
 
