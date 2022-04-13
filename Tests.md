@@ -1,18 +1,18 @@
-# 1: Redundant AD infrastructure using DC1 + DC2
+# 1: Redundant AD infrastructure using [[DC01]] + [[DC02]]
 
-## DC2 test
-* Turning off DC1 altogether will allow for DC2 to kick in and for the AD to still be accessible by the workstations and management.
+## [[DC02]] test
+* Turning off [[DC01]] altogether will allow for [[DC02]] to kick in and for the AD to still be accessible by the workstations and management.
 
-## While DC1 is off...
-* Log back into a workstation using the AD accounts created to test this while DC1 is temporarily shut off.  
+## While [[DC01]] is off...
+* Log back into a workstation using the AD accounts created to test this while [[DC01]] is temporarily shut off.  
 * Run the following commands to test functionality   
 ![image](https://user-images.githubusercontent.com/71083461/162553677-17836966-bbc8-42c1-be90-182f65b5a69f.png)
 
-# 2: MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure. (WIP)
-* mgmt01 should have the capabilities of a regular workstation, and should have access to server manager  
+# 2: [[MGMT01]], [[DC01]], [[DC02]], [[DFS01]], [[DFS02]] and your workstations represent your Active Directory Infrastructure. (WIP)
+* [[MGMT01]] should have the capabilities of a regular workstation, and should have access to server manager  
 ![image](https://user-images.githubusercontent.com/71083461/162553778-8f9b04d9-a91e-4484-b6ba-c260d5bf42a0.png)
 
-* Inside Server Manager, you should be able to see that dc01 and dc02 are enabled and running the desired modules (after they have been added)
+* Inside Server Manager, you should be able to see that [[DC01]] and [[DC02]] are enabled and running the desired modules (after they have been added)
 ![image](https://user-images.githubusercontent.com/71083461/162553798-bbf73eac-6912-4f69-ad3d-66c1247c72da.png) 
 ![image](https://user-images.githubusercontent.com/71083461/162553806-924ee0f2-f9e1-40a6-86b0-fde4f6cf5d82.png)
 
