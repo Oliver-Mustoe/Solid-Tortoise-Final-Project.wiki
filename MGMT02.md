@@ -21,4 +21,4 @@ Restart
 * Once the workstation has given it's keys to mgmt02, run `cat yyy_key.pub >> ~/.ssh/authorized_keys`
 * You should now be able to ssh into each of the machines without a password
 ## Completing Milestones
-To complete Milestone 1 enter `ansible-playbook -i inventory Milestone01.yaml` (may need to add "--ask-vault-pass" if you decide to vault, instructions in the all.yml file) from inside `~/Solid-Tortoise-Final-Project/ANSIBLE_AND_PREP/ANSIBLE/`
+To complete Milestone 1 enter `ansible-playbook -i inventory` [Milestone01.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/Milestone01.yaml) (may need to add "--ask-vault-pass" if you decide to vault, instructions in the all.yml file) from inside `~/Solid-Tortoise-Final-Project/ANSIBLE_AND_PREP/ANSIBLE/`
