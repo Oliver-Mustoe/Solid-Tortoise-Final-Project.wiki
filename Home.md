@@ -94,6 +94,7 @@ Computers required to be turned on: [[FW01]], [[DC01]] or [[DC02]], [[DHCP01]], 
 8. On each of the computers below, follow the DHCP setup section:
 * [WKS01 DHCP setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/WKS01#dhcp-setup)
 * [WKS02 DHCP setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/WKS02#dhcp-setup)  
+
 (**Notes For Milestone 2:** UTIL should be restarted before playbook is started, ensure UTIL is NOT part of the domain before the playbook starts, during execution will need to supply root password for dhcp01 and dhcp02)
 
 
