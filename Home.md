@@ -33,6 +33,9 @@
 | 13          | Use Ansible to add a new Linux local user can be an SSH user or one with a   password.                                                                                                                                                                 | WIP  |
 | 14          | Use Ansible to add a new Windows domain user.                                                                                                                                                                                                          | WIP  |
 
+## Build Documentation
+### Milestone 1
+### Milestone 2
 ## Network diagrams (Each header is linked to the code)
 ### [Milestone 1](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/main/Milestone%20Network%20Diagrams/Milestone%201)
 ![ASa](https://user-images.githubusercontent.com/71083461/161404704-c1928bac-8003-4802-b8c2-b446e6d64f54.png)
