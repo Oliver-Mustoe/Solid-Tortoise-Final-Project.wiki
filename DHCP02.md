@@ -7,6 +7,6 @@
 
 ## Setup for Ansible playbooks
 * Set root password
-* From mgmt02 send over deployer_ansible_receive.bash
+* From mgmt02 send over [deployer_ansible_receive.bash](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/BASH_PREP/deployer_ansible_receive.bash)
 * Ran on localhost system
 * Copy public ssh key from mgmt02
