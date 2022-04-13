@@ -1,4 +1,4 @@
-## Build Documentation
+## Inventory
 | System | LAN IP              | Description                     |
 |--------|---------------------|---------------------------------|
 | [[FW01]]   | 172.16.1.2          | Pfsense Firewall                |
