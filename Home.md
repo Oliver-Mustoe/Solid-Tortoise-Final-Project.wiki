@@ -1,7 +1,7 @@
 ## Index
 * [Inventory](#Inventory)
 * [RVTM](#RVTM)
-* [Network Diagrams](#Network diagrams)
+* [Network Diagrams](#Network-diagrams)
 * [Build Documentation](#Build-Documentation)
 
 ## Inventory
