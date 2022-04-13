@@ -51,4 +51,5 @@
 
 ## Build Documentation
 ### Milestone 1
+Computers required to be turned on: [[FW01]], [[DC01]], [[DC02]], [[MGMT01]], [[MGMT02]], [[WKS01]], [[WKS02]]
 ### Milestone 2
