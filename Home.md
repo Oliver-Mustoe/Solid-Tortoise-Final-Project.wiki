@@ -70,7 +70,12 @@ Computers required to be turned on: [[FW01]], [[DC01]], [[DC02]], [[MGMT01]], [[
 8. Complete the ansible setup each for step 6's computers 
 9. Ensure that the `group_vars/all.yml` file is populated with the correct hostnames and and passwords (the domain user variables can be set to whatever domain admin account you wish to create)
 10. SSH to each of the computers from [[MGMT02]], `ssh (APPROPRIATE HOSTNAME)@(IP OF COMPUTER)`
-11. Complete milestone 1 by entering T`ansible-playbook -i inventory.txt` [Milestone01.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/Milestone01.yaml) (may need to add "--ask-vault-pass" if you decide to vault, instructions in the all.yml file) from inside `~/Solid-Tortoise-Final-Project/ANSIBLE_AND_PREP/ANSIBLE/`
+11. Complete milestone 1 by entering T`ansible-playbook -i inventory.txt` [Milestone01.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/Milestone01.yaml) on [[MGMT02]] (may need to add "--ask-vault-pass" if you decide to vault, instructions in the all.yml file) from inside `~/Solid-Tortoise-Final-Project/ANSIBLE_AND_PREP/ANSIBLE/`
+12. After playbook completion, Use server manager on [[MGMT01]] and follow the sections for server manager for the following computers:
+* [DC01 server manager setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DC01#using-server-manager)
+* [DC02 server manager setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DC02#using-server-manager)
+
+
 ### Milestone 2
 Computers required to be turned on: [[FW01]], [[DC01]] or [[DC02]], [[DHCP01]], [[DHCP02]], [[UTIL]], [[MGMT02]], [[WKS01]], [[WKS02]]
 1. On the following systems, login and follow the Setup for routing sections
@@ -86,7 +91,9 @@ Computers required to be turned on: [[FW01]], [[DC01]] or [[DC02]], [[DHCP01]], 
 5. Should be able to ssh into each of the computers, and be able to sudo without a password
 6. Ensure that the `group_vars/all.yml` file is populated with the correct hostnames and and passwords (might have been updated since last use)
 7. Complete milestone 2 by entering `ansible-playbook -i inventory.txt` [Milestone02.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/Milestone02.yaml) (may need to add "--ask-vault-pass" if you decide to vault, instructions in the all.yml file) from inside `~/Solid-Tortoise-Final-Project/ANSIBLE_AND_PREP/ANSIBLE/`
-
+8. On each of the computers below, follow the DHCP setup section:
+* [WKS01 DHCP setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/WKS01#dhcp-setup)
+* [WKS02 DHCP setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/WKS02#dhcp-setup)
 (**Notes For Milestone 2:** UTIL should be restarted before playbook is started, ensure UTIL is NOT part of the domain before the playbook starts, during execution will need to supply root password for dhcp01 and dhcp02)
 
 
