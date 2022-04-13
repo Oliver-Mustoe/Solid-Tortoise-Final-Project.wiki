@@ -6,14 +6,14 @@
 | [[DC02]]   | 172.16.1.13         | Windows Server 2019 Server Core |
 | [[MGMT01]] | 172.16.1.14         | Windows Server 2019             |
 | [[MGMT02]] | 172.16.1.16         | Ubuntu 20.04 Cloud Server       |
-| [[WKS01]]  | 172.16.1.100 - TEMP | Windows 10                      |
-| [[WKS02]]  | 172.16.1.101 - TEMP | Windows 10                      |
-| DFS01  | WIP                 |                                 |
-| DFS02  | WIP                 |                                 |
-| DHCP01 | WIP                 |                                 |
-| DHCP02 | WIP                 |                                 |
-| DOCKER | WIP                 |                                 |
-| UTIL   | WIP                 |                                 |
+| [[WKS01]]  | DHCP                | Windows 10                      |
+| [[WKS02]]  | DHCP                | Windows 10                      |
+| [[DFS01]]  | WIP                 | Windows Server 2019 Server Core |
+| [[DFS02]]  | WIP                 | Windows Server 2019 Server Core |
+| [[DHCP01]] | 172.16.1.10         | CentOS 7                        |
+| [[DHCP02]] | 172.16.1.11         | CentOS 7                        |
+| [[DOCKER]] | WIP                 | Ubuntu 20.04 Cloud Server       |
+| [[UTIL]]   | 172.16.1.15         | CentOS 7                        |
 
 ## RVTM
 | Requirement | Description                                                                                                                                                                                                                                            | Test |
