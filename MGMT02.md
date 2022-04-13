@@ -8,7 +8,7 @@ Restart
 ## Setup for Ansible playbooks
 ### Pre-flight
 * First git the repository `git clone https://github.com/Oliver-Mustoe/Solid-Tortoise.git`
-* Get the needed user and setup future sudoers `bash Solid-Tortoise/ANSIBLE_WITH_PREP/BASH_PREP/deployer_ansible_admin.bash`, 
+* Get the needed user and setup future sudoers `bash Solid-Tortoise/ANSIBLE_WITH_PREP/BASH_PREP/`[deployer_ansible_receive.bash](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/BASH_PREP/deployer_ansible_admin.bash), 
 * Restart the system
 * Log in as the deployer user
 * git the repository again as the user `git clone https://github.com/Oliver-Mustoe/Solid-Tortoise.git`
