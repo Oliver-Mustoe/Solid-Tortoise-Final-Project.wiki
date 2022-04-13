@@ -19,4 +19,4 @@ From a administrative powershell session:
 
 ## DHCP Setup
 From an administrative powershell session:
-Run the following command to activate DHCP on the computer: `netsh interface set address "Ethernet0" dhcp`
+Run the following command to activate DHCP on the computer: `netsh interface ip set address "Ethernet0" dhcp`
