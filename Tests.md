@@ -8,7 +8,7 @@
 * Run the following commands to test functionality   
 ![image](https://user-images.githubusercontent.com/71083461/162553677-17836966-bbc8-42c1-be90-182f65b5a69f.png)
 
-# 2.1: [[MGMT01]], [[DC01]], [[DC02]], [[DFS01]], [[DFS02]] and your workstations represent your Active Directory Infrastructure. (WIP)
+# 5.1: [[MGMT01]], [[DC01]], [[DC02]], [[DFS01]], [[DFS02]] and your workstations represent your Active Directory Infrastructure. (WIP)
 * [[MGMT01]] should have the capabilities of a regular workstation, and should have access to server manager  
 ![image](https://user-images.githubusercontent.com/71083461/162553778-8f9b04d9-a91e-4484-b6ba-c260d5bf42a0.png)
 
@@ -16,11 +16,11 @@
 ![image](https://user-images.githubusercontent.com/71083461/162553798-bbf73eac-6912-4f69-ad3d-66c1247c72da.png) 
 ![image](https://user-images.githubusercontent.com/71083461/162553806-924ee0f2-f9e1-40a6-86b0-fde4f6cf5d82.png)
 
-# 2.2: Your domain should be your groupname.local. 
+# 5.2: Your domain should be your groupname.local. 
 * When, on any workstation, you can run ipconfig you should see that you domain is set to "tortoise.local"  
 ![image](https://user-images.githubusercontent.com/71083461/162553732-5dac7e6e-9f57-47bb-aff1-5ea579b21241.png)  
 
-# 2.3: Join all Windows systems to the domain and at least one of your Linux systems. (WIP)
+# 5.3: Join all Windows systems to the domain and at least one of your Linux systems. (WIP)
 * Any machine should be able to run whoami, and see the that you are in the domain with a domain account  
 ![image](https://user-images.githubusercontent.com/71083461/162553744-7392cfda-8b5b-496b-a216-904232beb621.png)  
 
