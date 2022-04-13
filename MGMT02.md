@@ -24,7 +24,7 @@ Restart
 (**NOTE:** xxx = server last octet, yyy = machine hostname/ip, zzz = host username)
 * Once the computer is set, run `scp Solid-Tortoise/ANSIBLE_WITH_PREP/BASH_PREP/deployer_ansible_receive.bash zzz@yyy:` to copy the needed files to the host
 * Then, once they have ran the command, then send over the ssh key with `ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@yyy`
-* Should not be able to ssh into the linux machine
+* Should now be able to ssh into the linux machine
 
 
 ## Completing Milestones
