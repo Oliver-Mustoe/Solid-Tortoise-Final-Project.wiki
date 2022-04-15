@@ -41,6 +41,6 @@
 ![image](https://user-images.githubusercontent.com/71083461/162553841-a54257d2-68d7-4539-b7c4-6cdfa11d15f2.png)
 
 # 12: Use Ansible to install a yum package
-* As a part of installing the [UTIL.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/UTIL.yaml) file, many yum files were installed including "realm" which is shown to be functioning below.
+* As a part of running the [UTIL.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/UTIL.yaml) playbook, many yum files were installed including "realm" which is shown to be functioning below.  
 ![unknown](https://user-images.githubusercontent.com/70916199/163500271-1b4c79db-e9b9-484d-aeb8-b3abf6a018e3.png)
 
