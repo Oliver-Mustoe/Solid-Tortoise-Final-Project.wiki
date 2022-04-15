@@ -77,7 +77,8 @@ Computers required to be turned on: [[FW01]], [[DC01]], [[DC02]], [[MGMT01]], [[
 
 
 ### Milestone 2
-Computers required to be turned on: [[FW01]], [[DC01]] or [[DC02]], [[DHCP01]], [[DHCP02]], [[UTIL]], [[MGMT02]], [[WKS01]], [[WKS02]]
+Computers required to be turned on: [[FW01]], [[DC01]] or [[DC02]], [[DHCP01]], [[DHCP02]], [[UTIL]], [[MGMT02]], [[WKS01]], [[WKS02]]  
+ENSURE THAT ALL COMPUTERS CLOCKS ARE SYNCED!
 1. On the following systems, login and follow the Setup for routing sections
 * [DHCP01 routing setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DHCP01#setup-for-routing)
 * [DHCP02 routing setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DHCP02#setup-for-routing)
