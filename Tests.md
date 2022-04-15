@@ -21,7 +21,7 @@
 
 ![IPconfigall](https://user-images.githubusercontent.com/71086240/163501198-0ec1eb12-52c0-41bc-9348-50cecd590283.png)
 
-# 3:MGMT02 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems.
+# 3:MGMT02 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems (WIP).
 
 
 # 4: UTIL will be a system that you can provision with a new application via MGMT02 and Ansible. It can also be used to assist in meeting other requirements. Deploy an application that has not been covered in class to util, using an Ansible playbook.
