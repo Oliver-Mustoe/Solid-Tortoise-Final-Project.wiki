@@ -13,16 +13,20 @@
 ## [[DHCP02]] test
 * Turning off [[DHCP01]] altogether will allow for [[DHCP02]] to kick in and take over dhcp leases
 
-### While [[DHCP01]] is on...
+* While [[DHCP01]] is on...  
+
 ![DHCP01on](https://user-images.githubusercontent.com/71086240/163501167-1924cce4-57f4-438f-a4d4-741ced4e0648.png)
 
-### ipconfig /release and turning off [[DHCP01]] then ipconfig /renew with only [[DHCP02]] on, also shows that the DHCP server has switched
+* ipconfig /release and turning off [[DHCP01]] then ipconfig /renew with only [[DHCP02]] on, also shows that the DHCP server has switched  
+
 ![ReleaseandRenew](https://user-images.githubusercontent.com/71086240/163501175-31ccaa4b-ced7-43c7-92a5-9939b08ded04.png)
 
 ![IPconfigall](https://user-images.githubusercontent.com/71086240/163501198-0ec1eb12-52c0-41bc-9348-50cecd590283.png)
 
 # 3: [[MGMT02]] will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems (WIP).
-
+* Below shows that interactive Ansible ad-hoc commands can be run against the desired currently available hosts  
+![unknown](https://user-images.githubusercontent.com/71083461/163503187-3d38ee13-2d97-493f-9b98-e318a2b0a881.png)
+ 
 
 # 4: [[UTIL]] will be a system that you can provision with a new application via [[MGMT02]] and Ansible. It can also be used to assist in meeting other requirements. Deploy an application that has not been covered in class to util, using an Ansible playbook.
 
@@ -30,35 +34,44 @@
 * Run `curl https://secure.eicar.org/eicar.com.txt >> `[virus.txt](https://secure.eicar.org/eicar.com.txt) to create a test file that will pick up in the clamscan process.
 * Verify the file has been created through `ls`
 * Run the following command `clamscan -ri` to perform a scan. -r is recursive and the -i doesn't show the scanning process and just prints the results and flagged virus' as shown in the image. This will show the created file above.
-* The following shows the above actions on UTIL
+* The following shows the above actions on UTIL  
+
 ![unknown](https://user-images.githubusercontent.com/70916199/163497363-c163f7d7-9770-42bd-ab25-82a13dc46e5e.png)
 
 
 # 5.1: [[MGMT01]], [[DC01]], [[DC02]], [[DFS01]], [[DFS02]] and your workstations represent your Active Directory Infrastructure. (WIP)
 * [[MGMT01]] should have the capabilities of a regular workstation, and should have access to server manager  
+
 ![image](https://user-images.githubusercontent.com/71083461/162553778-8f9b04d9-a91e-4484-b6ba-c260d5bf42a0.png)
 
-* Inside Server Manager, you should be able to see that [[DC01]] and [[DC02]] are enabled and running the desired modules (after they have been added)
-![image](https://user-images.githubusercontent.com/71083461/162553798-bbf73eac-6912-4f69-ad3d-66c1247c72da.png) 
+* Inside Server Manager, you should be able to see that [[DC01]] and [[DC02]] are enabled and running the desired modules (after they have been added)  
+
+![image](https://user-images.githubusercontent.com/71083461/162553798-bbf73eac-6912-4f69-ad3d-66c1247c72da.png)  
+
 ![image](https://user-images.githubusercontent.com/71083461/162553806-924ee0f2-f9e1-40a6-86b0-fde4f6cf5d82.png)
 
 
 # 5.2: Your domain should be your groupname.local. 
 * When, on any workstation, you can run ipconfig you should see that you domain is set to "tortoise.local"  
+
 ![image](https://user-images.githubusercontent.com/71083461/162553732-5dac7e6e-9f57-47bb-aff1-5ea579b21241.png)  
 
 # 5.3: Join all Windows systems to the domain and at least one of your Linux systems. (WIP)
 * Any machine should be able to run whoami, and see the that you are in the domain with a domain account  
+
 ![image](https://user-images.githubusercontent.com/71083461/162553744-7392cfda-8b5b-496b-a216-904232beb621.png)  
 
 * Any machine should be to ping machines in the network  
+
 ![image](https://user-images.githubusercontent.com/71083461/162553841-a54257d2-68d7-4539-b7c4-6cdfa11d15f2.png)
 
 # 11: Use Ansible to install an apt-package
-* As part of running the [Install_Apps_M2.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/main/ANSIBLE_AND_PREP/ANSIBLE/Install_Apps_M2.yaml) playbook, apt packages such as "neofetch" can be shown fully operational below.
+* As part of running the [Install_Apps_M2.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/main/ANSIBLE_AND_PREP/ANSIBLE/Install_Apps_M2.yaml) playbook, the apt package "neofetch" can be shown fully operational below.  
+
 ![unknown](https://user-images.githubusercontent.com/70916199/163501778-ac787010-8cd7-4a14-9abb-1f7697618954.png)
 
 # 12: Use Ansible to install a yum package
 * As a part of running the [UTIL.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/UTIL.yaml) playbook, many yum files were installed including "realm" which is shown to be functioning below.  
+
 ![unknown](https://user-images.githubusercontent.com/70916199/163500271-1b4c79db-e9b9-484d-aeb8-b3abf6a018e3.png)
 
