@@ -10,6 +10,13 @@
 
 # 4: UTIL will be a system that you can provision with a new application via MGMT02 and Ansible. It can also be used to assist in meeting other requirements. Deploy an application that has not been covered in class to util, using an Ansible playbook.
 
+## Creating a test for ClamAV
+* Run `curl https://secure.eicar.org/eicar.com.txt >> virus.txt` to create a test file that will pick up in the clamscan process
+* Run the following command `clamscan -ri` to perform a scan. -r is recursive and the -i don't show the scanning process and just prints the results as shown in the image.
+* Once the scan summary appears, you should see the following
+![unknown](https://user-images.githubusercontent.com/70916199/163497363-c163f7d7-9770-42bd-ab25-82a13dc46e5e.png)
+
+
 # 5.1: [[MGMT01]], [[DC01]], [[DC02]], [[DFS01]], [[DFS02]] and your workstations represent your Active Directory Infrastructure. (WIP)
 * [[MGMT01]] should have the capabilities of a regular workstation, and should have access to server manager  
 ![image](https://user-images.githubusercontent.com/71083461/162553778-8f9b04d9-a91e-4484-b6ba-c260d5bf42a0.png)
