@@ -3,19 +3,19 @@
 ## [[DC02]] test
 * Turning off [[DC01]] altogether will allow for [[DC02]] to kick in and for the AD to still be accessible by the workstations and management. In this test we create a test OU which is made when [[DC01]] is turned off
 
-* While [[DC01]] is off...  
+### While [[DC01]] is off...  
 
 ![DC01Off](https://user-images.githubusercontent.com/71086240/163505288-4d11a39d-bdcb-44e7-a8bf-5b8f8d62d621.png)
 
-* Create the OU...  
+### Create the OU...  
 
 ![NewOUPog](https://user-images.githubusercontent.com/71086240/163505295-bb451d7f-79a3-44ab-9e77-f61bb24b31a0.png)
 
-* New OU on [[DC02]] while [[DC01]] is off...  
+### New OU on [[DC02]] while [[DC01]] is off...  
 
 ![ShowOUWhileDC01Off](https://user-images.githubusercontent.com/71086240/163505301-b959fc85-f1e4-4aba-acaa-9a8454ca489b.png)
 
-* [[DC01]] back on and synced  
+### [[DC01]] back on and synced  
 
 ![OUSyncOnDC01](https://user-images.githubusercontent.com/71086240/163505394-ba812e67-c0e4-4049-ac34-a88f37d85e91.png)
 
