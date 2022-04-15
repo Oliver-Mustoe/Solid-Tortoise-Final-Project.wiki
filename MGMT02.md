@@ -32,4 +32,4 @@ To complete Milestone 1 enter `ansible-playbook -i inventory.txt` [Milestone01.y
 
 To complete Milestone 2 enter `ansible-playbook -i inventory.txt` [Milestone02.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/Milestone02.yaml) (may need to add "--ask-vault-pass" if you decide to vault, instructions in the all.yml file) from inside `~/Solid-Tortoise-Final-Project/ANSIBLE_AND_PREP/ANSIBLE/`
 
-(**Notes For Milestone 2:** UTIL should be restarted before playbook is started, ensure UTIL is NOT part of the domain before the playbook starts, during execution will need to supply root password for [[DHCP01 and [[DHCP02]])
+(**Notes For Milestone 2:** UTIL should be restarted before playbook is started, ensure UTIL is NOT part of the domain before the playbook starts, during execution will need to supply root password for [[DHCP01]] and [[DHCP02]])
