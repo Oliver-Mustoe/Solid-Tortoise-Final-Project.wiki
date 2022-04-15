@@ -13,10 +13,10 @@
 ## [[DHCP02]] test
 * Turning off [[DHCP01]] altogether will allow for [[DHCP02]] to kick in and take over dhcp leases
 
-## While [[DHCP01]] is on...
+### While [[DHCP01]] is on...
 ![DHCP01on](https://user-images.githubusercontent.com/71086240/163501167-1924cce4-57f4-438f-a4d4-741ced4e0648.png)
 
-## ipconfig /release and turning off [[DHCP01]] then ipconfig /renew with only [[DHCP02]] on...
+### ipconfig /release and turning off [[DHCP01]] then ipconfig /renew with only [[DHCP02]] on, also shows that the DHCP server has switched
 ![ReleaseandRenew](https://user-images.githubusercontent.com/71086240/163501175-31ccaa4b-ced7-43c7-92a5-9939b08ded04.png)
 
 ![IPconfigall](https://user-images.githubusercontent.com/71086240/163501198-0ec1eb12-52c0-41bc-9348-50cecd590283.png)
