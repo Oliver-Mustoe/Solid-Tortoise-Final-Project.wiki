@@ -27,7 +27,7 @@
 # 4: [[UTIL]] will be a system that you can provision with a new application via [[MGMT02]] and Ansible. It can also be used to assist in meeting other requirements. Deploy an application that has not been covered in class to util, using an Ansible playbook.
 
 ## Test for ClamAV (our provisioned application)
-* Run `curl https://secure.eicar.org/eicar.com.txt >> virus.txt` to create a test file that will pick up in the clamscan process.
+* Run `curl https://secure.eicar.org/eicar.com.txt >> `[virus.txt](https://secure.eicar.org/eicar.com.txt) to create a test file that will pick up in the clamscan process.
 * Verify the file has been created through `ls`
 * Run the following command `clamscan -ri` to perform a scan. -r is recursive and the -i doesn't show the scanning process and just prints the results and flagged virus' as shown in the image. This will show the created file above.
 * The following shows the above actions on UTIL
