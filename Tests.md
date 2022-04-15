@@ -26,11 +26,11 @@
 ## [[DHCP02]] test
 * Turning off [[DHCP01]] altogether will allow for [[DHCP02]] to kick in and take over DHCP leases
 
-* While [[DHCP01]] is on...  
+### While [[DHCP01]] is on...  
 
 ![DHCP01on](https://user-images.githubusercontent.com/71086240/163501167-1924cce4-57f4-438f-a4d4-741ced4e0648.png)
 
-* ipconfig /release and turning off [[DHCP01]] then ipconfig /renew with only [[DHCP02]] on, also shows that the DHCP server has switched  
+### ipconfig /release and turning off [[DHCP01]] then ipconfig /renew with only [[DHCP02]] on, also shows that the DHCP server has switched  
 
 ![ReleaseandRenew](https://user-images.githubusercontent.com/71086240/163501175-31ccaa4b-ced7-43c7-92a5-9939b08ded04.png)
 
@@ -62,7 +62,7 @@
 
 ![image](https://user-images.githubusercontent.com/71083461/162553778-8f9b04d9-a91e-4484-b6ba-c260d5bf42a0.png)
 
-* Inside Server Manager, you should be able to see that [[DC01]] and [[DC02]] are enabled and running the desired modules (after they have been added)  
+### Inside Server Manager, you should be able to see that [[DC01]] and [[DC02]] are enabled and running the desired modules (after they have been added)  
 
 ![image](https://user-images.githubusercontent.com/71083461/162553798-bbf73eac-6912-4f69-ad3d-66c1247c72da.png)  
 
@@ -79,7 +79,7 @@
 
 ![image](https://user-images.githubusercontent.com/71083461/162553744-7392cfda-8b5b-496b-a216-904232beb621.png)  
 
-* Any machine should be to ping machines in the network  
+### Any machine should be to ping machines in the network  
 
 ![image](https://user-images.githubusercontent.com/71083461/162553841-a54257d2-68d7-4539-b7c4-6cdfa11d15f2.png)
 
