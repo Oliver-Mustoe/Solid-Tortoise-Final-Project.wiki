@@ -8,7 +8,18 @@
 * Run the following commands to test functionality   
 ![image](https://user-images.githubusercontent.com/71083461/162553677-17836966-bbc8-42c1-be90-182f65b5a69f.png)
 
-# 2: DHCP01 and DHCP02 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP01 or DHCP02 and ipconfig /release and ipconfig /renew from WKS01.
+# 2: [[DHCP01]] and [[DHCP02]] should provide DHCP services to your LAN. They should also be redundant. Turn off [[DHCP01]] or [[DHCP02]] and ipconfig /release and ipconfig /renew from [[WKS01]].
+
+## [[DHCP02]] test
+* Turning off [[DHCP01]] altogether will allow for [[DHCP02]] to kick in and take over dhcp leases
+
+## While [[DHCP01]] is on...
+![DHCP01on](https://user-images.githubusercontent.com/71086240/163501167-1924cce4-57f4-438f-a4d4-741ced4e0648.png)
+
+## ipconfig /release and turning off [[DHCP01]] then ipconfig /renew with only [[DHCP02]] on...
+![ReleaseandRenew](https://user-images.githubusercontent.com/71086240/163501175-31ccaa4b-ced7-43c7-92a5-9939b08ded04.png)
+
+![IPconfigall](https://user-images.githubusercontent.com/71086240/163501198-0ec1eb12-52c0-41bc-9348-50cecd590283.png)
 
 # 3:MGMT02 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems.
 
