@@ -8,7 +8,7 @@
 * Run the following commands to test functionality   
 ![image](https://user-images.githubusercontent.com/71083461/162553677-17836966-bbc8-42c1-be90-182f65b5a69f.png)
 
-# DHCP01 and DHCP02 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP01 or DHCP02 and ipconfig /release and ipconfig /renew from WKS01.
+# 2: DHCP01 and DHCP02 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP01 or DHCP02 and ipconfig /release and ipconfig /renew from WKS01.
 
 # 4: UTIL will be a system that you can provision with a new application via MGMT02 and Ansible. It can also be used to assist in meeting other requirements. Deploy an application that has not been covered in class to util, using an Ansible playbook.
 
