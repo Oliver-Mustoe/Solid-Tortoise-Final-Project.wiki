@@ -1,17 +1,25 @@
 # 1: Redundant AD infrastructure using [[DC01]] + [[DC02]]
 
 ## [[DC02]] test
-* Turning off [[DC01]] altogether will allow for [[DC02]] to kick in and for the AD to still be accessible by the workstations and management.
+* Turning off [[DC01]] altogether will allow for [[DC02]] to kick in and for the AD to still be accessible by the workstations and management. In this test we create a test OU which is made when [[DC01]] is turned off
 
 ## While [[DC01]] is off...
-* Log back into a workstation using the AD accounts created to test this while [[DC01]] is temporarily shut off.  
-* Run the following commands to test functionality   
-![image](https://user-images.githubusercontent.com/71083461/162553677-17836966-bbc8-42c1-be90-182f65b5a69f.png)
+![DC01Off](https://user-images.githubusercontent.com/71086240/163505288-4d11a39d-bdcb-44e7-a8bf-5b8f8d62d621.png)
+
+##  Create the OU...
+![NewOUPog](https://user-images.githubusercontent.com/71086240/163505295-bb451d7f-79a3-44ab-9e77-f61bb24b31a0.png)
+
+## New OU on [[DC02]] while [[DC01]] is off...
+![ShowOUWhileDC01Off](https://user-images.githubusercontent.com/71086240/163505301-b959fc85-f1e4-4aba-acaa-9a8454ca489b.png)
+
+* [[DC01]] back on and synced
+![OUSyncOnDC01](https://user-images.githubusercontent.com/71086240/163505394-ba812e67-c0e4-4049-ac34-a88f37d85e91.png)
+
 
 # 2: [[DHCP01]] and [[DHCP02]] should provide DHCP services to your LAN. They should also be redundant. Turn off [[DHCP01]] or [[DHCP02]] and ipconfig /release and ipconfig /renew from [[WKS01]].
 
 ## [[DHCP02]] test
-* Turning off [[DHCP01]] altogether will allow for [[DHCP02]] to kick in and take over dhcp leases
+* Turning off [[DHCP01]] altogether will allow for [[DHCP02]] to kick in and take over DHCP leases
 
 * While [[DHCP01]] is on...  
 
