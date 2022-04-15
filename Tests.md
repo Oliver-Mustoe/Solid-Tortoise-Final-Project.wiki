@@ -16,6 +16,8 @@
 ![image](https://user-images.githubusercontent.com/71083461/162553798-bbf73eac-6912-4f69-ad3d-66c1247c72da.png) 
 ![image](https://user-images.githubusercontent.com/71083461/162553806-924ee0f2-f9e1-40a6-86b0-fde4f6cf5d82.png)
 
+# 4: UTIL will be a system that you can provision with a new application via MGMT02 and Ansible. It can also be used to assist in meeting other requirements. Deploy an application that has not been covered in class to util, using an Ansible playbook.
+
 # 5.2: Your domain should be your groupname.local. 
 * When, on any workstation, you can run ipconfig you should see that you domain is set to "tortoise.local"  
 ![image](https://user-images.githubusercontent.com/71083461/162553732-5dac7e6e-9f57-47bb-aff1-5ea579b21241.png)  
