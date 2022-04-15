@@ -24,7 +24,8 @@
 ![IPconfigall](https://user-images.githubusercontent.com/71086240/163501198-0ec1eb12-52c0-41bc-9348-50cecd590283.png)
 
 # 3: [[MGMT02]] will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems (WIP).
-* Below shows that interactive Ansible ad-hoc commands can be run against the desired currently available hosts  
+* Below shows that interactive Ansible ad-hoc commands can be run against the desired currently available hosts with the command `ansible linux -i inventory.txt -m shell -a ps --ask-vault-pass`  
+
 ![unknown](https://user-images.githubusercontent.com/71083461/163503187-3d38ee13-2d97-493f-9b98-e318a2b0a881.png)
  
 
