@@ -22,7 +22,7 @@ Restart
 * You should now be able to ssh into each of the machines without a password
 ### Setup Keys: Linux
 (**NOTE:** xxx = server last octet, yyy = machine hostname, zzz = host username)
-* Once the computer is set, run `scp Solid-Tortoise/ANSIBLE_WITH_PREP/BASH_PREP/deployer_ansible_receive.bash zzz@172.16.1.xxx:` to copy the needed files to the host
+* Once the computer is set, run `scp Solid-Tortoise/ANSIBLE_WITH_PREP/BASH_PREP/`[deployer_ansible_admin.bash](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/BASH_PREP/deployer_ansible_admin.bash)` zzz@172.16.1.xxx:` to copy the needed files to the host
 * Then, once they have ran the command, then send over the ssh key with `ssh-copy-id -i ~/.ssh/id_rsa.pub hatchling@172.16.1.xxx`
 * Should now be able to ssh into the linux machine
 
@@ -32,4 +32,4 @@ To complete Milestone 1 enter `ansible-playbook -i inventory.txt` [Milestone01.y
 
 To complete Milestone 2 enter `ansible-playbook -i inventory.txt` [Milestone02.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/Milestone02.yaml) (may need to add "--ask-vault-pass" if you decide to vault, instructions in the all.yml file) from inside `~/Solid-Tortoise-Final-Project/ANSIBLE_AND_PREP/ANSIBLE/`
 
-(**Notes For Milestone 2:** UTIL should be restarted before playbook is started, ensure UTIL is NOT part of the domain before the playbook starts, during execution will need to supply root password for dhcp01 and dhcp02)
+(**Notes For Milestone 2:** UTIL should be restarted before playbook is started, ensure UTIL is NOT part of the domain before the playbook starts, during execution will need to supply root password for [[DHCP01 and [[DHCP02]])
