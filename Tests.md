@@ -12,7 +12,7 @@
 ## New OU on [[DC02]] while [[DC01]] is off...
 ![ShowOUWhileDC01Off](https://user-images.githubusercontent.com/71086240/163505301-b959fc85-f1e4-4aba-acaa-9a8454ca489b.png)
 
-* [[DC01]] back on and synced
+## [[DC01]] back on and synced
 ![OUSyncOnDC01](https://user-images.githubusercontent.com/71086240/163505394-ba812e67-c0e4-4049-ac34-a88f37d85e91.png)
 
 
