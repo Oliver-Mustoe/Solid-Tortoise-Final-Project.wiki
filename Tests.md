@@ -15,6 +15,7 @@
 ## [[DC01]] back on and synced
 ![OUSyncOnDC01](https://user-images.githubusercontent.com/71086240/163505394-ba812e67-c0e4-4049-ac34-a88f37d85e91.png)
 
+---------------------------------------------------------------------------------------------------------------------------------------------
 
 # 2: [[DHCP01]] and [[DHCP02]] should provide DHCP services to your LAN. They should also be redundant. Turn off [[DHCP01]] or [[DHCP02]] and ipconfig /release and ipconfig /renew from [[WKS01]].
 
@@ -31,11 +32,14 @@
 
 ![IPconfigall](https://user-images.githubusercontent.com/71086240/163501198-0ec1eb12-52c0-41bc-9348-50cecd590283.png)
 
+---------------------------------------------------------------------------------------------------------------------------------------------
+
 # 3: [[MGMT02]] will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems (WIP).
 * Below shows that interactive Ansible ad-hoc commands can be run against the desired currently available hosts with the command `ansible linux -i inventory.txt -m shell -a ps --ask-vault-pass`  
 
 ![unknown](https://user-images.githubusercontent.com/71083461/163503187-3d38ee13-2d97-493f-9b98-e318a2b0a881.png)
  
+---------------------------------------------------------------------------------------------------------------------------------------------
 
 # 4: [[UTIL]] will be a system that you can provision with a new application via [[MGMT02]] and Ansible. It can also be used to assist in meeting other requirements. Deploy an application that has not been covered in class to util, using an Ansible playbook.
 
@@ -47,6 +51,7 @@
 
 ![unknown](https://user-images.githubusercontent.com/70916199/163497363-c163f7d7-9770-42bd-ab25-82a13dc46e5e.png)
 
+---------------------------------------------------------------------------------------------------------------------------------------------
 
 # 5.1: [[MGMT01]], [[DC01]], [[DC02]], [[DFS01]], [[DFS02]] and your workstations represent your Active Directory Infrastructure. (WIP)
 * [[MGMT01]] should have the capabilities of a regular workstation, and should have access to server manager  
@@ -74,10 +79,14 @@
 
 ![image](https://user-images.githubusercontent.com/71083461/162553841-a54257d2-68d7-4539-b7c4-6cdfa11d15f2.png)
 
+---------------------------------------------------------------------------------------------------------------------------------------------
+
 # 11: Use Ansible to install an apt-package
 * As part of running the [Install_Apps_M2.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/main/ANSIBLE_AND_PREP/ANSIBLE/Install_Apps_M2.yaml) playbook, the apt package "neofetch" can be shown fully operational below.  
 
 ![unknown](https://user-images.githubusercontent.com/70916199/163501778-ac787010-8cd7-4a14-9abb-1f7697618954.png)
+
+---------------------------------------------------------------------------------------------------------------------------------------------
 
 # 12: Use Ansible to install a yum package
 * As a part of running the [UTIL.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/UTIL.yaml) playbook, many yum files were installed including "realm" which is shown to be functioning below.  
