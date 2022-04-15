@@ -10,6 +10,9 @@
 
 # 2: DHCP01 and DHCP02 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP01 or DHCP02 and ipconfig /release and ipconfig /renew from WKS01.
 
+# 3:MGMT02 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems.
+
+
 # 4: UTIL will be a system that you can provision with a new application via MGMT02 and Ansible. It can also be used to assist in meeting other requirements. Deploy an application that has not been covered in class to util, using an Ansible playbook.
 
 ## Test for ClamAV (our provisioned application)
