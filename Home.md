@@ -52,14 +52,14 @@
 ## Build Documentation
 ### Milestone 1
 Computers required to be turned on: [[FW01]], [[DC01]], [[DC02]], [[MGMT01]], [[MGMT02]], [[WKS01]], [[WKS02]]
-1. First, follow the [[FW01's]] [setup section](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/FW01#setup) up the the web gui. After, use option 8 in pfsense and run `ping google.com` to ensure connectivity.
-2. Follow [[WKS01's]] [routing setup section](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/WKS01#setup-for-routing). Connect to "http://172.16.1.2" and continue with the web gui section of [[FW01's]] [setup gui section](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/FW01#webgui-config)
+1. First, follow the [[FW01]] [setup section](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/FW01#setup) up the the web gui. After, use option 8 in pfsense and run `ping google.com` to ensure connectivity.
+2. Follow [[WKS01]] [routing setup section](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/WKS01#setup-for-routing). Connect to "http://172.16.1.2" and continue with the web gui section of [[FW01]], [web gui section](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/FW01#webgui-config)
 3. Follow the routing setup sections for the following systems:
 * [DC01 routing setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DC01#setup-for-routing)
 * [DC02 routing setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DC02#setup-for-routing)
 * [MGMT01 routing setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/MGMT01#setup-for-routing)  
 4. All computers, for this milestone, should be able to ping google.com and get a response
-5. Follow [[MGMT02's]] [routing setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/MGMT02#setup-for-routing) and [pre-flight](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/MGMT02#pre-flight) sections
+5. Follow [[MGMT02]] [routing setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/MGMT02#setup-for-routing) and [pre-flight](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/MGMT02#pre-flight) sections
 6. On each of the following systems, follow the Setup for Ansible playbooks section up until [[MGMT02]] needs to send them it's ssh key:
 * [DC01 ansible setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DC01#setup-for-ansible-playbooks)
 * [DC02 ansible setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DC02#setup-for-ansible-playbooks)
@@ -82,12 +82,12 @@ Computers required to be turned on: [[FW01]], [[DC01]] or [[DC02]], [[DHCP01]], 
 * [DHCP01 routing setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DHCP01#setup-for-routing)
 * [DHCP02 routing setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DHCP02#setup-for-routing)
 * [UTIL routing setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/UTIL#setup-for-routing)
-2. On [[MGMT02]], follow [Setup Keys: Linux's](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/MGMT02/_edit#setup-keys-linux) first step (sending over the file).
+2. On [[MGMT02]], follow [Setup Keys: Linux](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/MGMT02/_edit#setup-keys-linux) first step (sending over the file).
 3. On the following systems, follow the Setup for Ansible playbooks section (key will be managed in step 4)
 * [DHCP01 ansible setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DHCP01#setup-for-ansible-playbooks)
 * [DHCP02 ansible setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DHCP02#setup-for-ansible-playbooks)
 * [UTIL ansible setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/UTIL#setup-for-ansible-playbooks)
-4. On [[MGMT02]], follow [Setup Keys: Linux's](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/MGMT02/_edit#setup-keys-linux) from where was left of in step 1.
+4. On [[MGMT02]], follow [Setup Keys: Linux](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/MGMT02/_edit#setup-keys-linux) from where was left of in step 1.
 5. Should be able to ssh into each of the computers, and be able to sudo without a password
 6. Ensure that the `group_vars/all.yml` file is populated with the correct hostnames and and passwords (might have been updated since last use)
 7. Complete milestone 2 by entering `ansible-playbook -i inventory.txt` [Milestone02.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/Milestone02.yaml) (may need to add "--ask-vault-pass" if you decide to vault, instructions in the all.yml file) from inside `~/Solid-Tortoise-Final-Project/ANSIBLE_AND_PREP/ANSIBLE/`
