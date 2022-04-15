@@ -14,6 +14,6 @@
 
 ## Direct run on mgmt02
 * Make sure [[DHCP01]] and [[DHCP02]] have passwords for root users
-* `curl https://raw.githubusercontent.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/main/dhcp_script.sh > dhcp_script.sh`
+* `curl https://raw.githubusercontent.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/main/dhcp_script.sh > `[dhcp_script.sh](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/main/dhcp_script.sh)
 * `chmod +x dhcp_script.sh`
 * `./dhcp_script.sh`
