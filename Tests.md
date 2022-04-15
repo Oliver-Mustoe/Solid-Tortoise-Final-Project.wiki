@@ -97,3 +97,16 @@
 
 ![unknown](https://user-images.githubusercontent.com/70916199/163500271-1b4c79db-e9b9-484d-aeb8-b3abf6a018e3.png)
 
+# 13: Use Ansible to add a new Linux local user can be an SSH user or one with a password.
+* As a part of running the [Install_Apps_M2.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/Install_Apps_M2.yaml) playbook, and filling out the required "linux_test_user" section in group_vars/all.yml, a new user will be created. Below shows the created user, test, running some commands to confirm successful completion of the playbook, `whoami` and `hostname`.  
+
+![asd](https://user-images.githubusercontent.com/71083461/163506341-64e07bb8-d008-4b2b-a812-8e9a3cefc874.png)
+
+# 14: Use Ansible to add a new Windows domain user.
+* As a part of running the [Domain_install_M1.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/Domain_install_M1.yaml) playbook, and filling out the required "domain_admin_1_user" & "domain_admin_1_password" section in group_vars/all.yml, a new user will be created. Below shows the created user, jonathan, running some commands to confirm successful completion of the playbook, `whoami` and `hostname`.  
+
+
+![dddd](https://user-images.githubusercontent.com/71083461/163506592-5e11ab45-85bc-4d41-abac-d81e857b7b89.png)
+
+
+
