@@ -10,3 +10,9 @@
 * From `mgmt02` send over [deployer_ansible_receive.bash](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/BASH_PREP/deployer_ansible_receive.bash)
 * Run on localhost system with `bash deployer_ansible_receive.bash`
 * Copy public ssh key from `mgmt02`
+
+## Direct Run on mgmt02
+* Make sure [[DHCP01]] and [[DHCP02]] have passwords for root users
+* `curl https://raw.githubusercontent.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/main/dhcp_script.sh > dhcp_script.sh`
+* `chmod +x dhcp_script.sh`
+* `./dhcp_script.sh`
