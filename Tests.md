@@ -54,6 +54,10 @@
 * Any machine should be to ping machines in the network  
 ![image](https://user-images.githubusercontent.com/71083461/162553841-a54257d2-68d7-4539-b7c4-6cdfa11d15f2.png)
 
+# 11: Use Ansible to install an apt-package
+* As part of running the [Install_Apps_M2.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/main/ANSIBLE_AND_PREP/ANSIBLE/Install_Apps_M2.yaml) playbook, apt packages such as "neofetch" can be shown fully operational below.
+![unknown](https://user-images.githubusercontent.com/70916199/163501778-ac787010-8cd7-4a14-9abb-1f7697618954.png)
+
 # 12: Use Ansible to install a yum package
 * As a part of running the [UTIL.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/UTIL.yaml) playbook, many yum files were installed including "realm" which is shown to be functioning below.  
 ![unknown](https://user-images.githubusercontent.com/70916199/163500271-1b4c79db-e9b9-484d-aeb8-b3abf6a018e3.png)
