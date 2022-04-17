@@ -88,7 +88,7 @@ ENSURE THAT ALL COMPUTERS CLOCKS ARE SYNCED!
 * [DHCP01 ansible setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DHCP01#setup-for-ansible-playbooks)
 * [DHCP02 ansible setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DHCP02#setup-for-ansible-playbooks)
 * [UTIL ansible setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/UTIL#setup-for-ansible-playbooks)
-4. On [[MGMT02]], follow [Setup Keys: Linux](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/MGMT02/_edit#setup-keys-linux) from where was left of in step 1.
+4. On [[MGMT02]], follow [Setup Keys: Linux](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/MGMT02/_edit#setup-keys-linux) from where was left of in step 2.
 5. Should be able to ssh into each of the computers, and be able to sudo without a password
 6. Ensure that the `group_vars/all.yml` file is populated with the correct hostnames and and passwords (might have been updated since last use)
 7. Complete milestone 2 by entering `ansible-playbook -i inventory.txt` [Milestone02.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/Milestone02.yaml) (may need to add "--ask-vault-pass" if you decide to vault, instructions in the all.yml file) from inside `~/Solid-Tortoise-Final-Project/ANSIBLE_AND_PREP/ANSIBLE/`
