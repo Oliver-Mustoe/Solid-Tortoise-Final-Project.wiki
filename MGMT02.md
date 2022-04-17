@@ -22,8 +22,8 @@ Restart
 * You should now be able to ssh into each of the machines without a password
 ### Setup Keys: Linux
 (**NOTE:** xxx = server last octet, yyy = machine hostname, zzz = host username)
-* Once the computer is set, run `scp Solid-Tortoise/ANSIBLE_WITH_PREP/BASH_PREP/`[deployer_ansible_admin.bash](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/BASH_PREP/deployer_ansible_admin.bash) `zzz@172.16.1.xxx:` to copy the needed files to the host
-* Then, once they have ran the command, then send over the ssh key with `ssh-copy-id -i ~/.ssh/id_rsa.pub hatchling@172.16.1.xxx`
+* Once the computer is set, run `scp Solid-Tortoise/ANSIBLE_WITH_PREP/BASH_PREP/`[deployer_ansible_receive.bash](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/BASH_PREP/deployer_ansible_receive.bash) `zzz@172.16.1.xxx:` to copy the needed files to the host
+* Then, once they have ran the command, send over the public ssh key with `ssh-copy-id -i ~/.ssh/id_rsa.pub hatchling@172.16.1.xxx`
 * Should now be able to ssh into the linux machine
 
 
