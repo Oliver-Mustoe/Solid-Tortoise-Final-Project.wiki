@@ -8,11 +8,11 @@
 | [[MGMT02]] | 172.16.1.16         | Ubuntu 20.04 Cloud Server       |
 | [[WKS01]]  | DHCP                | Windows 10                      |
 | [[WKS02]]  | DHCP                | Windows 10                      |
-| [[DFS01]]  | WIP                 | Windows Server 2019 Server Core |
-| [[DFS02]]  | WIP                 | Windows Server 2019 Server Core |
+| [[DFS01]]  | 172.16.1.21         | Windows Server 2019 Server Core |
+| [[DFS02]]  | 172.16.1.22         | Windows Server 2019 Server Core |
 | [[DHCP01]] | 172.16.1.10         | CentOS 7                        |
 | [[DHCP02]] | 172.16.1.11         | CentOS 7                        |
-| [[DOCKER]] | WIP                 | Ubuntu 20.04 Cloud Server       |
+| [[DOCKER]] | 172.16.1.5         | Ubuntu 20.04 Cloud Server       |
 | [[UTIL]]   | 172.16.1.15         | CentOS 7                        |
 
 ## RVTM
