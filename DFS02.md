@@ -4,7 +4,7 @@
 * Use 172.16.1.21/24 as the static IP
 * For a default gateway use 172.16.1.2
 * Set 172.16.1.12, 172.16.1.13 as the DNS, until future notice
-* Going back to the main sconfig menu, change the computer name to "dfs01" and choose to reset the device
+* Going back to the main sconfig menu, change the computer name to "dfs02" and choose to reset the device
 ## Setup for Ansible playbooks
 From an administrative powershell session:
 * Run the following command to install ssh capabilities `Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0`
