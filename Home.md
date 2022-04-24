@@ -96,3 +96,5 @@ ENSURE THAT ALL COMPUTERS CLOCKS ARE SYNCED!
 ## Milestone Final
 1. Change [[MGMT02]] net-plan to the following, and then reboot  
 ![image](https://user-images.githubusercontent.com/71083461/164571466-a5fbccb6-63fc-471e-ac61-58fdafa1c969.png)
+
+(**Notes For Milestone FINAL:** Several playbooks in this step are run once so it is recommended to backup everything before running them, if replicated folder is having issues reboot the workstation accessing it,)
