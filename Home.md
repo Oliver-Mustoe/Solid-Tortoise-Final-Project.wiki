@@ -97,4 +97,4 @@ ENSURE THAT ALL COMPUTERS CLOCKS ARE SYNCED!
 1. Change [[MGMT02]] net-plan to the following, and then reboot  
 ![image](https://user-images.githubusercontent.com/71083461/164571466-a5fbccb6-63fc-471e-ac61-58fdafa1c969.png)
 
-(**Notes For Milestone FINAL:** Several playbooks in this step are run once so it is recommended to backup everything before running them, if replicated folder is having issues reboot the workstation accessing it,)
+(**Notes For Milestone FINAL:** Several playbooks in this step are run once so it is recommended to backup everything before running them, if the replicated folder is unable to accessed by the network (especially if you have previously created the folder) it is recommended to restart machines involved ([[DFS01]]),[[DFS02]], [[DC01]], [[DC02]], [[MGMT01]],)
