@@ -9,7 +9,7 @@
 ### Or
 * Run the following command to install ssh capabilities `Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0`
 * Then enable and set the startup type of the sshd service with the commands `Start-Service sshd` & `Set-Service -Name sshd -StartupType Automatic`
-* Have a workstation ssh over the needed files with the command `scp $PATH\PS_PREP\* champuser@172.16.1.14:`
+* Have a workstation ssh over the needed files with the command `scp $PATH\PS_PREP\* administrator@172.16.1.14:`
 ### Then
 From a administrative powershell session:
 * First set your execution policy to unrestricted `set-executionpolicy unrestricted`
