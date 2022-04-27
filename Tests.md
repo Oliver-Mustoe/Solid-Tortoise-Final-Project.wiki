@@ -87,7 +87,8 @@
 # 6: Create an AD security group called linux-admins. Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements).
 * To get this setup run the [linux_admin.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/linux_admin.yaml) playbook. This will get the GPO and Domain Joined Linux box setup with the group being sudoers.
 
-* This test shows the user linuxadmin-adm logged into UTIL and showing groups and being able to run `sudo -i`
+* This test shows the user linuxadmin-adm logged into UTIL and showing groups and being able to run `sudo cat /etc/sudoers.d/sys265` (to show in sudoers file) and `sudo -i`
+![Linuxadmin](https://user-images.githubusercontent.com/71086240/165414496-92f2a055-6f19-4d42-8cb1-e123c693e805.png)
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 # 7: Install docker and a wiki/application of your choice on DOCKER. (NOT WORDPRESS!)
