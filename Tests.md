@@ -58,17 +58,17 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 # 5.1: [[MGMT01]], [[DC01]], [[DC02]], [[DFS01]], [[DFS02]] and your workstations represent your Active Directory Infrastructure. (WIP)
-* [[MGMT01]] should have the capabilities of a regular workstation, and should have access to server manager  
+* Using the command `Get-ADComputer -Filter * -Properties * |Select -Property Name,DNSHostName,OperatingSystem,Enabled` you will be able to see the entire Active Directory Infrastructure.  
 
-![image](https://user-images.githubusercontent.com/71083461/162553778-8f9b04d9-a91e-4484-b6ba-c260d5bf42a0.png)
+![image](https://user-images.githubusercontent.com/71083461/165579486-2abea563-cc69-44d6-beff-835d9868a727.png)
 
-### Inside Server Manager, you should be able to see that [[DC01]] and [[DC02]] are enabled and running the desired modules (after they have been added)  
+* Using the command `Get-WindowsFeature -ComputerName <COMPUTER_NAME_HERE> | Where installed` to see the exact features each server computer is running:  
 
-![image](https://user-images.githubusercontent.com/71083461/162553798-bbf73eac-6912-4f69-ad3d-66c1247c72da.png)  
+### MGMT01
+![image](https://user-images.githubusercontent.com/71083461/165579722-3263f529-fc4b-4488-9504-dd5526c83c77.png)
 
-![image](https://user-images.githubusercontent.com/71083461/162553806-924ee0f2-f9e1-40a6-86b0-fde4f6cf5d82.png)
-
-
+### DC01
+### DC01
 # 5.2: Your domain should be your groupname.local. 
 * When, on any workstation, you can run ipconfig you should see that you domain is set to "tortoise.local"  
 
