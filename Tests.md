@@ -82,6 +82,10 @@
 ### Any machine should be to ping machines in the network  
 
 ![image](https://user-images.githubusercontent.com/71083461/162553841-a54257d2-68d7-4539-b7c4-6cdfa11d15f2.png)
+--------------------------------------------------------------------------------------------------------------------------------------------
+-
+# 6: Create an AD security group called linux-admins. Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements).
+* As a 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 # 7: Install docker and a wiki/application of your choice on DOCKER. (NOT WORDPRESS!)
 * As a part of running [DOCKER.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/DOCKER.yaml) or [Milestone_final](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/Milestone_final.yaml), a instance of Owncloud will be setup.  
