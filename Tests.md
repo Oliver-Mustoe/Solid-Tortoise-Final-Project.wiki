@@ -57,7 +57,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-# 5.1: [[MGMT01]], [[DC01]], [[DC02]], [[DFS01]], [[DFS02]] and your workstations represent your Active Directory Infrastructure. (WIP)
+# 5.1: [[MGMT01]], [[DC01]], [[DC02]], [[DFS01]], [[DFS02]] and your workstations represent your Active Directory Infrastructure.
 * Using the command `Get-ADComputer -Filter * -Properties * |Select -Property Name, DNSHostName, OperatingSystem, Enabled` you will be able to see the entire Active Directory Infrastructure.  
 
 ![image](https://user-images.githubusercontent.com/71083461/165579486-2abea563-cc69-44d6-beff-835d9868a727.png)
@@ -80,24 +80,23 @@
 ![image](https://user-images.githubusercontent.com/71083461/165580514-2dbfff31-ed71-4fcf-8e9c-4044d07ae503.png)
 
 # 5.2: Your domain should be your groupname.local. 
-* When, on any workstation, you can run ipconfig you should see that you domain is set to "tortoise.local"  
+* When, on any workstation, you can run `ipconfig /all` you should see that you domain is set to "tortoise.local"  
 
 ![image](https://user-images.githubusercontent.com/71083461/162553732-5dac7e6e-9f57-47bb-aff1-5ea579b21241.png)  
 
-# 5.3: Join all Windows systems to the domain and at least one of your Linux systems. (WIP)
-* Any machine should be able to run whoami, and see the that you are in the domain with a domain account  
+# 5.3: Join all Windows systems to the domain and at least one of your Linux systems.
+* All Windows computers are shown to be joined to the domain as a part of [5.1](#51-mgmt01-dc01-dc02-dfs01-dfs02-and-your-workstations-represent-your-active-directory-infrastructure), UTIL, a Linux computer, is shown in that list. As a part of the [UTIL.yaml] playbook, UTIL is domain joined. To verify, login to UTIL with a domain account with the username format of `USERNAME@tortoise.local` and run the command `realm list`  
 
-![image](https://user-images.githubusercontent.com/71083461/162553744-7392cfda-8b5b-496b-a216-904232beb621.png)  
+![image](https://user-images.githubusercontent.com/71083461/165581995-9f62079e-e476-409d-9ea1-d31a71566642.png)
 
-### Any machine should be to ping machines in the network  
 
-![image](https://user-images.githubusercontent.com/71083461/162553841-a54257d2-68d7-4539-b7c4-6cdfa11d15f2.png)
+
 --------------------------------------------------------------------------------------------------------------------------------------------
--
 # 6: Create an AD security group called linux-admins. Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements).
 * To get this setup run the [linux_admin.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/linux_admin.yaml) playbook. This will get the GPO and Domain Joined Linux box setup with the group being sudoers.
 
-* This test shows the user linuxadmin-adm logged into UTIL and showing groups and being able to run `sudo cat /etc/sudoers.d/sys265` (to show in sudoers file) and `sudo -i`
+* This test shows the user linuxadmin-adm logged into UTIL and showing groups and being able to run `sudo cat /etc/sudoers.d/sys265` (to show in sudoers file) and `sudo -i`  
+
 ![Linuxadmin](https://user-images.githubusercontent.com/71086240/165414496-92f2a055-6f19-4d42-8cb1-e123c693e805.png)
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
