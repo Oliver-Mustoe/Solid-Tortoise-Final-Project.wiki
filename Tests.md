@@ -82,6 +82,18 @@
 ### Any machine should be to ping machines in the network  
 
 ![image](https://user-images.githubusercontent.com/71083461/162553841-a54257d2-68d7-4539-b7c4-6cdfa11d15f2.png)
+---------------------------------------------------------------------------------------------------------------------------------------------
+# 7: Install docker and a wiki/application of your choice on DOCKER. (NOT WORDPRESS!)
+* As a part of running [DOCKER.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/DOCKER.yaml) or [Milestone_final](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/Milestone_final.yaml), a instance of Owncloud will be setup.  
+
+* On [[DOCKER]], you should be able to run `sudo docker ps` and recieve the following results  
+
+![image](https://user-images.githubusercontent.com/71083461/165413172-7961b606-059a-448a-a409-9252bd98296a.png)
+
+* And you should be able to navigate to `http://<YOUR_IP_HERE>:8080` and see the following (it will be asking to be making a admin user, but that has already completed here)  
+
+![image](https://user-images.githubusercontent.com/71083461/165413332-8c1618e9-fcb4-4c53-8b0a-979c7069d051.png)
+
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
