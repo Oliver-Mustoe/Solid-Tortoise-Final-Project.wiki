@@ -85,10 +85,9 @@
 ![image](https://user-images.githubusercontent.com/71083461/162553732-5dac7e6e-9f57-47bb-aff1-5ea579b21241.png)  
 
 # 5.3: Join all Windows systems to the domain and at least one of your Linux systems.
-* All Windows computers are shown to be joined to the domain as a part of [5.1](#51-mgmt01-dc01-dc02-dfs01-dfs02-and-your-workstations-represent-your-active-directory-infrastructure), UTIL, a Linux computer, is shown in that list. As a part of the [UTIL.yaml] playbook, UTIL is domain joined. To verify, login to UTIL with a domain account with the username format of `USERNAME@tortoise.local` and run the command `realm list`  
+* All Windows computers are shown to be joined to the domain as a part of [5.1](#51-mgmt01-dc01-dc02-dfs01-dfs02-and-your-workstations-represent-your-active-directory-infrastructure), UTIL, a Linux computer, is shown in that list. As a part of the [UTIL.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/UTIL.yaml) playbook, [[UTIL]] is domain joined. To verify, login to UTIL with a domain account with the username format of `USERNAME@tortoise.local` and run the command `realm list`  
 
 ![image](https://user-images.githubusercontent.com/71083461/165581995-9f62079e-e476-409d-9ea1-d31a71566642.png)
-
 
 
 --------------------------------------------------------------------------------------------------------------------------------------------
