@@ -95,5 +95,20 @@ ENSURE THAT ALL COMPUTERS CLOCKS ARE SYNCED!
 ## Milestone Final
 1. Change [[MGMT02]] net-plan to the following, and then reboot  
 ![image](https://user-images.githubusercontent.com/71083461/164571466-a5fbccb6-63fc-471e-ac61-58fdafa1c969.png)
+2. Follow the routing sections of each:
+* [DFS01 routing setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DFS01#setup-for-routing)
+* [DFS02 routing setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DFS02#setup-for-routing)
+* [DOCKER routing setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DOCKER#setup-for-routing)
+3. All of the above machines should be able to `ping google`
+3. Follow the Ansible setup sections up until keys are needed from MGMT02:
+* [DFS01 Ansible setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DFS01#setup-for-ansible-playbooks)
+* [DFS02 Ansible setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DFS02#setup-for-ansible-playbooks)
+* [DOCKER Ansible setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DOCKER#setup-for-ansible-playbooks)
+4. On [[MGMT02]], follow the appropriate setup guide for [Linux key setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/MGMT02#setup-keys-linux) or [Windows keys setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/MGMT02#setup-keys-windows)
+5. Continue with [[DFS01]], [[DFS02]], and [[DOCKER]] Ansible setup sections, should now be able to passwordless ssh into each of these machines from [[MGMT02]]
+6.
+
+
+
 
 (**Notes For Milestone FINAL:** Several playbooks in this step are run once so it is recommended to backup everything before running them, if the replicated folder is unable to accessed by the network (especially if you have previously created the folder) it is recommended to restart machines involved ([[DFS01]]),[[DFS02]], [[DC01]], [[DC02]], [[MGMT01]],)
