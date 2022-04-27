@@ -85,7 +85,10 @@
 --------------------------------------------------------------------------------------------------------------------------------------------
 -
 # 6: Create an AD security group called linux-admins. Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements).
-* As a 
+* To get this setup run the [linux_admin.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/linux_admin.yaml) playbook. This will get the GPO and Domain Joined Linux box setup with the group being sudoers.
+
+* This test shows the user linuxadmin-adm logged into UTIL and showing groups and being able to run `sudo -i`
+
 ---------------------------------------------------------------------------------------------------------------------------------------------
 # 7: Install docker and a wiki/application of your choice on DOCKER. (NOT WORDPRESS!)
 * As a part of running [DOCKER.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/DOCKER.yaml) or [Milestone_final](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/Milestone_final.yaml), a instance of Owncloud will be setup.  
