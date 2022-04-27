@@ -1,7 +1,7 @@
 # 1: Redundant AD infrastructure using [[DC01]] + [[DC02]]
 
 ## [[DC02]] test
-* Turning off [[DC01]] altogether will allow for [[DC02]] to kick in and for the AD to still be accessible by the workstations and management. In this test we create a test OU which is made when [[DC01]] is turned off
+* Turning off [[DC01]] altogether will allow for [[DC02]] to kick in and for the AD to still be accessible by the workstations and management. In this test we create a test OU which is made when [[DC01]] is turned off.
 
 ### While [[DC01]] is off...  
 
@@ -24,7 +24,7 @@
 # 2: [[DHCP01]] and [[DHCP02]] should provide DHCP services to your LAN. They should also be redundant. Turn off [[DHCP01]] or [[DHCP02]] and ipconfig /release and ipconfig /renew from [[WKS01]].
 
 ## [[DHCP02]] test
-* Turning off [[DHCP01]] altogether will allow for [[DHCP02]] to kick in and take over DHCP leases
+* Turning off [[DHCP01]] altogether will allow for [[DHCP02]] to kick in and take over DHCP leases.
 
 ### While [[DHCP01]] is on...  
 
@@ -39,9 +39,9 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 # 3: [[MGMT02]] will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems (WIP).
-* Below shows that interactive Ansible ad-hoc commands can be run against the desired currently available hosts with the command `ansible linux -i inventory.txt -m shell -a ps --ask-vault-pass`  
+* Below shows that interactive Ansible ad-hoc commands can be run against the desired currently available hosts with the command `ansible linux -i inventory_host.txt -m shell -a ps --ask-vault-pass`.  
 
-![unknown](https://user-images.githubusercontent.com/71083461/163503187-3d38ee13-2d97-493f-9b98-e318a2b0a881.png)
+![image](https://user-images.githubusercontent.com/71083461/165583639-ef10851b-c1de-4cdc-9bdd-b9cb9510ef97.png)
  
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -51,7 +51,7 @@
 * Run `curl https://secure.eicar.org/eicar.com.txt >> `[virus.txt](https://secure.eicar.org/eicar.com.txt) to create a test file that will pick up in the clamscan process.
 * Verify the file has been created through `ls`
 * Run the following command `clamscan -ri` to perform a scan. -r is recursive and the -i doesn't show the scanning process and just prints the results and flagged virus' as shown in the image. This will show the created file above.
-* The following shows the above actions on UTIL  
+* The following shows the above actions on UTIL:  
 
 ![unknown](https://user-images.githubusercontent.com/70916199/163497363-c163f7d7-9770-42bd-ab25-82a13dc46e5e.png)
 
@@ -80,12 +80,12 @@
 ![image](https://user-images.githubusercontent.com/71083461/165580514-2dbfff31-ed71-4fcf-8e9c-4044d07ae503.png)
 
 # 5.2: Your domain should be your groupname.local. 
-* When, on any workstation, you can run `ipconfig /all` you should see that you domain is set to "tortoise.local"  
+* When, on any workstation, you can run `ipconfig /all` you should see that you domain is set to "tortoise.local".  
 
 ![image](https://user-images.githubusercontent.com/71083461/162553732-5dac7e6e-9f57-47bb-aff1-5ea579b21241.png)  
 
 # 5.3: Join all Windows systems to the domain and at least one of your Linux systems.
-* All Windows computers are shown to be joined to the domain as a part of [5.1](#51-mgmt01-dc01-dc02-dfs01-dfs02-and-your-workstations-represent-your-active-directory-infrastructure), UTIL, a Linux computer, is shown in that list. As a part of the [UTIL.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/UTIL.yaml) playbook, [[UTIL]] is domain joined. To verify, login to UTIL with a domain account with the username format of `USERNAME@tortoise.local` and run the command `realm list`  
+* All Windows computers are shown to be joined to the domain as a part of [5.1](#51-mgmt01-dc01-dc02-dfs01-dfs02-and-your-workstations-represent-your-active-directory-infrastructure), UTIL, a Linux computer, is shown in that list. As a part of the [UTIL.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/UTIL.yaml) playbook, [[UTIL]] is domain joined. To verify, login to UTIL with a domain account with the username format of `USERNAME@tortoise.local` and run the command `realm list`.  
 
 ![image](https://user-images.githubusercontent.com/71083461/165581995-9f62079e-e476-409d-9ea1-d31a71566642.png)
 
