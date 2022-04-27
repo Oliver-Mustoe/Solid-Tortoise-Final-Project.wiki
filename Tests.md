@@ -58,7 +58,7 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 # 5.1: [[MGMT01]], [[DC01]], [[DC02]], [[DFS01]], [[DFS02]] and your workstations represent your Active Directory Infrastructure. (WIP)
-* Using the command `Get-ADComputer -Filter * -Properties * |Select -Property Name,DNSHostName,OperatingSystem,Enabled` you will be able to see the entire Active Directory Infrastructure.  
+* Using the command `Get-ADComputer -Filter * -Properties * |Select -Property Name, DNSHostName, OperatingSystem, Enabled` you will be able to see the entire Active Directory Infrastructure.  
 
 ![image](https://user-images.githubusercontent.com/71083461/165579486-2abea563-cc69-44d6-beff-835d9868a727.png)
 
@@ -68,7 +68,17 @@
 ![image](https://user-images.githubusercontent.com/71083461/165579722-3263f529-fc4b-4488-9504-dd5526c83c77.png)
 
 ### DC01
-### DC01
+![image](https://user-images.githubusercontent.com/71083461/165580177-c939d825-c278-498f-b35d-42e4f88a30ea.png)
+
+### DC02
+![image](https://user-images.githubusercontent.com/71083461/165580246-e9755d15-affb-4e5d-9a04-2bdf94603075.png)
+
+### DFS01
+![image](https://user-images.githubusercontent.com/71083461/165580349-8ad91db6-fdb0-4612-b4bb-15c3a89d6c85.png)
+
+### DFS02
+![image](https://user-images.githubusercontent.com/71083461/165580514-2dbfff31-ed71-4fcf-8e9c-4044d07ae503.png)
+
 # 5.2: Your domain should be your groupname.local. 
 * When, on any workstation, you can run ipconfig you should see that you domain is set to "tortoise.local"  
 
