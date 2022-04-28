@@ -113,6 +113,34 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 # 10: Move WKS01 and WKS02 user profiles and home directories to a DFS share.
+* Because of the set GPO settings, you should be able to make files while signed in as any of the domain users on [[WKS01]] and [[WKS02]] have the files be on the DFS share and on the other computer. For example, if you made "TEST1.txt" with the contents "This is test 1" on the Desktop folder for "jonathan" and "TEST2.txt" with the contents "This is test 2" in the Users folder for "jonathan". This can either be done on one of the workstations or by placing them inside the "jonathan.v6" folder in the DFS share "\\tortoise.local\shell_share\shell_share_user". The time on each of the files should also be the same.
+### On the DFS Share
+* TEST1  
+
+![image](https://user-images.githubusercontent.com/71083461/165667604-2dd6bba7-b86c-4e15-8e38-22f715a4a932.png)
+
+* TEST2  
+
+![image](https://user-images.githubusercontent.com/71083461/165667687-e4242996-0d85-41e6-ab25-30259eb05314.png)
+
+### On WKS01
+* TEST1  
+
+![image](https://user-images.githubusercontent.com/71083461/165667486-06cb3e6f-8c67-40e1-b103-ed5d80a48569.png)
+
+* TEST2  
+
+![image](https://user-images.githubusercontent.com/71083461/165667751-c5fc3f2a-3471-4714-a03a-0465f93962f0.png)
+
+### On WKS02
+* TEST1  
+
+![image](https://user-images.githubusercontent.com/71083461/165667883-740fe5f8-7a54-4273-8518-ac43084f5988.png)
+
+* TEST2  
+
+![image](https://user-images.githubusercontent.com/71083461/165667813-79e32d89-3587-4080-89b8-0bec21234b78.png)
+
 
 # 11: Use Ansible to install an apt-package
 * As part of running the [Install_Apps_M2.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/main/ANSIBLE_AND_PREP/ANSIBLE/Install_Apps_M2.yaml) playbook, the apt package "neofetch" can be shown fully operational below.  
