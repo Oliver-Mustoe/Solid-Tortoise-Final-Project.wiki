@@ -26,3 +26,11 @@ From a administrative powershell session:
 ## Add Servers pt 2
 * Then go to the all server tab
     * Just click `find now` and add DFS01 & DFS02 to the server list
+
+## Creating/Editing Group Policy
+* Within MGMT01's Server Manager, go to the group policy manager.
+* Within the domain OU "rdp" under "wallpaper", right-click to create and link a new group policy called "File Redirection" to the "rdp" OU
+* Move to User Configuration > Policies > Windows Settings > Folder Redirection
+* Go into each folder and select the basic redirection
+* For the path choose \\\tortoise.local\shell_share\shell_share_user as the path
+* In the settings tab choose Redirect the folder back to the local user profile location when the policy is removed in the Policy Removal section
