@@ -33,7 +33,10 @@ From a administrative powershell session:
 * Navigate to Computer Configuration > Policies > Administrative Templates > System > User Profiles
 * Edit the settings of the "Set roaming profile path for all users logged onto this computer" and enable it
 * Set `\\tortoise.local\shell_share\shell_share_user\%USERNAME%` as the path
+* Apply & Ok
 * Move to User Configuration > Policies > Windows Settings > Folder Redirection
 * Go into each folder and select the basic redirection
 * For the path choose `\\tortoise.local\shell_share\shell_share_user` as the path
 * In the settings tab choose Redirect the folder back to the local user profile location when the policy is removed in the Policy Removal section
+* Apply & Ok
+* Exit out of the editor, make sure the GPO is link-enabled and in the right OU
