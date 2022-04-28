@@ -116,11 +116,15 @@
 
 ## Creating/Editing Group Policy
 * Within MGMT01's Server Manager, go to the group policy manager.
-* Within the domain, right-click to create and link a new group policy called "File Redirection"
+* Within the domain, right-click to create and link a new group policy called "File Redirection" to the "rdp" OU
 * Navigate to Computer Configuration > Policies > Administrative Templates > System > User Profiles
 * Edit the settings of the "Set user as a home feature" and enable it
 * As a location set it as a network and enter \\tortoise.local\shell_share\shell_share_user as the path
-
+* Move to User Configuration > Policies > Windows Settings > Folder Redirection
+* Go into each folder and select the basic redirection
+* For the path choose \\tortoise.local\shell_share\shell_share_user as the path
+* In the settings tab choose Redirect the folder back to the local userprofile location when the policy is removed in the Policy Removal section
+* 
 
 # 11: Use Ansible to install an apt-package
 * As part of running the [Install_Apps_M2.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/main/ANSIBLE_AND_PREP/ANSIBLE/Install_Apps_M2.yaml) playbook, the apt package "neofetch" can be shown fully operational below.  
