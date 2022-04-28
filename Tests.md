@@ -109,6 +109,11 @@
 * And you should be able to navigate to `http://<YOUR_IP_HERE>:8080` and see the following (it will be asking to be making a admin user, but that has already completed here)  
 
 ![image](https://user-images.githubusercontent.com/71083461/165413332-8c1618e9-fcb4-4c53-8b0a-979c7069d051.png)
+---------------------------------------------------------------------------------------------------------------------------------------------
+# 8: Create a Domain Group Policy that applies corporate wallpaper to [[WKS01]] + [[WKS02]] + [[MGMT01]].
+* On any workstation or [[MGMT01]], you will be able to run `gpupdate /force` and have your desktop wallpaper will change to look like below:  
+
+![image](https://user-images.githubusercontent.com/71083461/165816675-75c43c1e-7068-4bcf-acf0-3ee827f0a78d.png)
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
