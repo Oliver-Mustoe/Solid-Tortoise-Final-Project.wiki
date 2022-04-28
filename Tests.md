@@ -141,7 +141,8 @@
 
 ![image](https://user-images.githubusercontent.com/71083461/165667813-79e32d89-3587-4080-89b8-0bec21234b78.png)
 
-
+**PLEASE SEE NOTE IN THIS [GPO SETUP](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/MGMT01#creatingediting-group-policy)**
+---------------------------------------------------------------------------------------------------------------------------------------------
 # 11: Use Ansible to install an apt-package
 * As part of running the [Install_Apps_M2.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/main/ANSIBLE_AND_PREP/ANSIBLE/Install_Apps_M2.yaml) playbook, the apt package "neofetch" can be shown fully operational below.  
 
