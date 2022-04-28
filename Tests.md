@@ -112,6 +112,15 @@
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
+# 10: Move WKS01 and WKS02 user profiles and home directories to a DFS share.
+
+## Creating/Editing Group Policy
+* Within MGMT01's Server Manager, go to the group policy manager.
+* Within the domain, right-click to create and link a new group policy called "File Redirection"
+* Navigate to Computer Configuration > Policies > Administrative Templates > System > User Profiles
+* Edit the settings of the "Set user as a home feature" and enable it
+* As a location set it as a network and enter \\tortoise.local\shell_share\shell_share_user as the path
+
 
 # 11: Use Ansible to install an apt-package
 * As part of running the [Install_Apps_M2.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/main/ANSIBLE_AND_PREP/ANSIBLE/Install_Apps_M2.yaml) playbook, the apt package "neofetch" can be shown fully operational below.  
