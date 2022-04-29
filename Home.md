@@ -106,10 +106,12 @@ ENSURE THAT ALL COMPUTERS CLOCKS ARE SYNCED!
 * [DOCKER Ansible setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DOCKER#setup-for-ansible-playbooks)
 4. On [[MGMT02]], follow the appropriate setup guide for [Linux key setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/MGMT02#setup-keys-linux) or [Windows keys setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/MGMT02#setup-keys-windows)
 5. Continue with [[DFS01]], [[DFS02]], and [[DOCKER]] Ansible setup sections, should now be able to passwordless ssh into each of these machines from [[MGMT02]]
-6. Complete most of the final milestone by entering `ansible-playbook -i inventory_host.txt` [Milestone_final.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/Milestone_final.yaml) (may need to add "--ask-vault-pass" if you decide to vault, instructions in the all.yml file) from inside `~/Solid-Tortoise-Final-Project/ANSIBLE_AND_PREP/ANSIBLE/`
-7. Follow the following GPO setup steps on MGMT01 (IN ORDER):
-* 
-* [Editing the GPO](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/MGMT01#creatingediting-group-policy)
-
+6. Complete most of the final milestone by entering `ansible-playbook -i inventory_host.txt` [Milestone_final_p1.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/Milestone_final_p1.yaml) (may need to add "--ask-vault-pass" if you decide to vault, instructions in the all.yml file) from inside `~/Solid-Tortoise-Final-Project/ANSIBLE_AND_PREP/ANSIBLE/`
+7. Follow the following GPO setup steps on MGMT01:
+* [GPO setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/MGMT01#setup-gpo)
+8. Then complete another part of the milestone by entering `ansible-playbook -i inventory_host.txt` [Milestone_final_p2.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/Milestone_final_p2.yaml) (may need to add "--ask-vault-pass" if you decide to vault, instructions in the all.yml file) from inside `~/Solid-Tortoise-Final-Project/ANSIBLE_AND_PREP/ANSIBLE/`
+9. Then run the following GPO setup steps IN ORDER:
+* [Wallpaper setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/MGMT01#wallpaper)
+* [GPO config](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/MGMT01#creatingediting-group-policy)
 
 (**Notes For Milestone FINAL:** Several playbooks in this step are run once so it is recommended to backup everything before running them, if the replicated folder is unable to accessed by the network (especially if you have previously created the folder) it is recommended to restart machines involved ([[DFS01]]),[[DFS02]], [[DC01]], [[DC02]], [[MGMT01]],)
