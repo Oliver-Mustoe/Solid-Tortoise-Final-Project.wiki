@@ -35,7 +35,6 @@ From a administrative powershell session:
 * Link the wallpaperset GPO to the whole domain.
 
 ## Creating/Editing Group Policy
-### Wallpaper
 * Within MGMT01's Server Manager, go to the group policy manager.
 * Within the domain OU "rdp" under "wallpaper", right-click to create and link a new group policy called "File Redirection" to the "rdp" OU
 * Navigate to Computer Configuration > Policies > Administrative Templates > System > User Profiles
