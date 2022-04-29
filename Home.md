@@ -92,7 +92,7 @@ ENSURE THAT ALL COMPUTERS CLOCKS ARE SYNCED!
 
 (**Notes For Milestone 2:** UTIL should be restarted before playbook is started, ensure UTIL is NOT part of the domain before the playbook starts, during execution will need to supply root password for dhcp01 and dhcp02)
 
-## Milestone Final
+### Milestone Final
 1. Change [[MGMT02]] net-plan to the following, and then reboot  
 ![image](https://user-images.githubusercontent.com/71083461/164571466-a5fbccb6-63fc-471e-ac61-58fdafa1c969.png)
 2. Follow the routing sections of each:
