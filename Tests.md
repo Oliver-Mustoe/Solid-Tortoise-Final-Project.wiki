@@ -48,7 +48,7 @@
 # 4: [[UTIL]] will be a system that you can provision with a new application via [[MGMT02]] and Ansible. It can also be used to assist in meeting other requirements. Deploy an application that has not been covered in class to util, using an Ansible playbook.
 
 ## Test for ClamAV (our provisioned application)
-* Run `curl https://secure.eicar.org/eicar.com.txt >> `[virus.txt](https://secure.eicar.org/eicar.com.txt) to create a test file that will pick up in the clamscan process.
+* Run `curl https://secure.eicar.org/eicar.com.txt >> `[virustest.txt](https://secure.eicar.org/eicar.com.txt) to create a test file that will pick up in the clamscan process.
 * Verify the file has been created through `ls`
 * Run the following command `clamscan -ri` to perform a scan. -r is recursive and the -i doesn't show the scanning process and just prints the results and flagged virus' as shown in the image. This will show the created file above.
 * The following shows the above actions on UTIL:  
@@ -129,7 +129,7 @@
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
-# 10: Move WKS01 and WKS02 user profiles and home directories to a DFS share.
+# 10: Move [[WKS01]] and [[WKS02]] user profiles and home directories to a DFS share.
 * Because of the set GPO settings, you should be able to make files while signed in as any of the domain users on [[WKS01]] and [[WKS02]] have the files be on the DFS share and on the other computer. For example, if you made "TEST1.txt" with the contents "This is test 1" on the Desktop folder for "jonathan" and "TEST2.txt" with the contents "This is test 2" in the Users folder for "jonathan". This can either be done on one of the workstations or by placing them inside the "jonathan.v6" folder in the DFS share "\\tortoise.local\shell_share\shell_share_user". The time on each of the files should also be the same.
 ### On the DFS Share
 * TEST1  
