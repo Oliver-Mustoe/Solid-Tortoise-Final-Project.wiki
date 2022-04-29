@@ -28,9 +28,7 @@ From a administrative powershell session:
     * Just click `find now` and add DFS01 & DFS02 to the server list
 
 ## Setup GPO
-* First change permission on DFS to allow Read/Write Domain Admins
-* Then run [GPO_Setup.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/GPO_Setup.yaml)
-* This will make the RDP GPO instantly and make the Wallpaper OU along with the base GPO for wallpaper. As well installs GPO Management onto [[MGMT01]]
+* Change the permissions on the DFS "shell_share" and "shell_share_user" to allow Read/Write for Domain Users and Full control for the Domain Admins
 ### Wallpaper
 * Link the wallpaperset GPO to the whole domain.
 
