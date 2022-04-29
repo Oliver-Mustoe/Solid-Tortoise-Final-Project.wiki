@@ -114,7 +114,7 @@ ENSURE THAT ALL COMPUTERS CLOCKS ARE SYNCED!
 * [Wallpaper setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/MGMT01#wallpaper)
 * [GPO config](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/MGMT01#creatingediting-group-policy)
 
-(**Notes For Milestone Final:** Several playbooks in this step are run once so it is recommended to backup everything before running them, if the replicated folder is unable to accessed by the network (especially if you have previously created the folder) it is recommended to restart machines involved ([[DFS01]]),[[DFS02]], [[DC01]], [[DC02]], [[MGMT01]],)
+(**Notes For Milestone Final:** Several playbooks in this step are run once so it is recommended to backup everything before running them, if the replicated folder is unable to accessed by the network (especially if you have previously created the folder) it is recommended to restart machines involved [[DFS01]],[[DFS02]], [[DC01]], [[DC02]], [[MGMT01]],)
 
 ## Milestone videos
 ### [Milestone 1]()
