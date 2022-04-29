@@ -7,3 +7,6 @@
   *  [Milestone 2](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki#milestone-2-1)
   *  [Milestone Final](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki#milestone-final)
 * [Milestone videos](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki#milestone-videos)
+  *  [Milestone 1](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki#milestone-1-2)
+  *  [Milestone 2](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki#milestone-1-2)
+  *  [Milestone Final](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki#milestone-final-2)
