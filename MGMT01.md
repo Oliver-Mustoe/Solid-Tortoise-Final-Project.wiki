@@ -27,6 +27,10 @@ From a administrative powershell session:
 * Then go to the all server tab
     * Just click `find now` and add DFS01 & DFS02 to the server list
 
+## Setup GPO
+* Run [GPO_Setup.yaml](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/ANSIBLE/GPO_Setup.yaml)
+* This will make the RDP GPO instantly and make the Wallpaper OU along with the base GPO for wallpaper. As well installs GPO Management onto [[MGMT01]]
+
 ## Creating/Editing Group Policy
 * Within MGMT01's Server Manager, go to the group policy manager.
 * Within the domain OU "rdp" under "wallpaper", right-click to create and link a new group policy called "File Redirection" to the "rdp" OU
