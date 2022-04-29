@@ -117,6 +117,6 @@ ENSURE THAT ALL COMPUTERS CLOCKS ARE SYNCED!
 (**Notes For Milestone Final:** Several playbooks in this step are run once so it is recommended to backup everything before running them, if the replicated folder is unable to accessed by the network (especially if you have previously created the folder) it is recommended to restart machines involved [[DFS01]],[[DFS02]], [[DC01]], [[DC02]], [[MGMT01]],)
 
 ## Milestone videos
-### [Milestone 1]()
-### [Milestone 2]()
-### [Milestone Final]()
+### [Milestone 1](https://drive.google.com/file/d/1R7ttKNTCpFrD8G6FDR0GChTqVDNyzySr/view?usp=sharing)
+### [Milestone 2](https://drive.google.com/file/d/1G4Ao1b6EuNpueg5miavesLHHeIrmvf0I/view?usp=sharing)
+### [Milestone Final](https://drive.google.com/file/d/1_5EhjoBA0viz3V-0V8tEz3CxLdLA3hEg/view?usp=sharing)
