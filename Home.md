@@ -99,7 +99,7 @@ ENSURE THAT ALL COMPUTERS CLOCKS ARE SYNCED!
 * [DFS01 routing setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DFS01#setup-for-routing)
 * [DFS02 routing setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DFS02#setup-for-routing)
 * [DOCKER routing setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DOCKER#setup-for-routing)
-3. All of the above machines should be able to `ping google`
+3. All of the above machines should be able to `ping google.com`
 3. Follow the Ansible setup sections up until keys are needed from MGMT02:
 * [DFS01 Ansible setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DFS01#setup-for-ansible-playbooks)
 * [DFS02 Ansible setup](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki/DFS02#setup-for-ansible-playbooks)
