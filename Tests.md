@@ -110,6 +110,17 @@
 
 ![image](https://user-images.githubusercontent.com/71083461/165413332-8c1618e9-fcb4-4c53-8b0a-979c7069d051.png)
 ---------------------------------------------------------------------------------------------------------------------------------------------
+# 8: Create a Domain Group Policy that allows [[WKS01]] + [[WKS02]] to remote desktop between one another.
+
+* Showing ip for wks02 and the connection asking for a passwd for wks02 
+
+![RDP1](https://user-images.githubusercontent.com/71086240/165868364-fafa4963-2b01-4430-86ea-49596ff9646a.png)
+
+* Active RDP session to wks02
+
+![RDP2](https://user-images.githubusercontent.com/71086240/165868368-391c7bc1-4c88-4f66-a21c-0590665b10a3.png)
+
+---------------------------------------------------------------------------------------------------------------------------------------------
 # 9: Create a Domain Group Policy that applies corporate wallpaper to [[WKS01]] + [[WKS02]] + [[MGMT01]].
 * On any workstation or [[MGMT01]], you will be able to run `gpupdate /force` and have your desktop wallpaper will change to look like below:  
 
