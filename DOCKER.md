@@ -7,6 +7,6 @@
 Restart
 ## Setup for Ansible playbooks
 * Set root password
-* From `mgmt02` send over [deployer_ansible_receive.bash](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/BASH_PREP/deployer_ansible_receive.bash)
-* Run on localhost system with `bash `[deployer_ansible_receive.bash](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/BASH_PREP/deployer_ansible_receive.bash)
+* From `mgmt02` send over [deployer_ansible_receive_ubuntu.bash](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/BASH_PREP/deployer_ansible_receive_ubuntu.bash)
+* Run on localhost system with `bash `[deployer_ansible_receive_ubuntu.bash](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/blob/Unsolid-Tortoise/ANSIBLE_AND_PREP/BASH_PREP/deployer_ansible_receive_ubuntu.bash)
 * Copy public ssh key from `mgmt02`
